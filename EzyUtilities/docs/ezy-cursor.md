@@ -1,33 +1,40 @@
 ---
-description: Windows mouse cursor customizer with precision dot cursors, mouse-following crosshair guides with a center gap, and live color controls for design and alignment.
+description: >-
+  Windows mouse cursor customizer with precision dot cursors, mouse-following
+  crosshair guides with a center gap, and live color controls for design and
+  alignment.
 ---
 
-# Ezy Cursor — Custom mouse cursors and screen crosshair guides for Windows
+# Ezy Cursor
+
+<figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the standard mouse pointer with a customizable cursor and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
 
 ## What is Ezy Cursor useful for?
 
-| Use case | How Ezy Cursor helps |
-| --- | --- |
-| 3D modeling and digital art | A small dot or crosshair makes it easier to see the detail beneath the pointer. |
-| UI and UX design | Horizontal and vertical guides provide a quick visual reference when comparing interface elements. |
-| Photoshop, Blender and Unreal Engine workflows | Choose a less intrusive system pointer for detailed work where the application uses the Windows cursor. |
-| Image editing and visual inspection | Compare the alignment of edges, objects and features across an image. |
-| Screen recording and tutorials | A contrasting cursor or ring can make pointer movements easier for viewers to follow, where the recording software captures them. |
-| Finding the mouse pointer | Choose a distinctive shape, color and outline to improve visibility against busy backgrounds. |
-| Desktop alignment and visual measurement | Use a mouse-following crosshair as a visual reference across the screen, without measuring numerical distances. |
+<figure><img src=".gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+
+| Use case                                       | How Ezy Cursor helps                                                                                                              |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| 3D modeling and digital art                    | A small dot or crosshair makes it easier to see the detail beneath the pointer.                                                   |
+| UI and UX design                               | Horizontal and vertical guides provide a quick visual reference when comparing interface elements.                                |
+| Photoshop, Blender and Unreal Engine workflows | Choose a less intrusive system pointer for detailed work where the application uses the Windows cursor.                           |
+| Image editing and visual inspection            | Compare the alignment of edges, objects and features across an image.                                                             |
+| Screen recording and tutorials                 | A contrasting cursor or ring can make pointer movements easier for viewers to follow, where the recording software captures them. |
+| Finding the mouse pointer                      | Choose a distinctive shape, color and outline to improve visibility against busy backgrounds.                                     |
+| Desktop alignment and visual measurement       | Use a mouse-following crosshair as a visual reference across the screen, without measuring numerical distances.                   |
 
 ## Features
 
-- **14 cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers.
-- **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides.
-- **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
-- **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
-- **Context-sensitive cursor control:** keep the standard Windows text I-beam and link hand, or use the selected custom cursor for these roles.
-- **Quick tray controls:** switch custom cursors on or off, change shapes and guides, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
-- **Persistent settings:** your preferences are retained between launches.
-- **Direct executable:** the C# WinForms app runs from `EzyCursor.exe`. The Slim arrow has a redrawn silhouette with its click point at the tip.
+* **14 cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers.
+* **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides.
+* **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
+* **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
+* **Context-sensitive cursor control:** keep the standard Windows text I-beam and link hand, or use the selected custom cursor for these roles.
+* **Quick tray controls:** switch custom cursors on or off, change shapes and guides, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
+* **Persistent settings:** your preferences are retained between launches.
+* **Direct executable:** the C# WinForms app runs from `EzyCursor.exe`. The Slim arrow has a redrawn silhouette with its click point at the tip.
 
 ## Why use a custom cursor instead of the default Windows arrow?
 
@@ -36,8 +43,6 @@ A standard arrow works well for general navigation, but its shape can obscure fi
 ## Download Ezy Cursor
 
 Ezy Cursor is intended to be available as a free download on Gumroad.
-
-<!-- Add the official Gumroad download link here before promoting the page. -->
 
 ## Getting started
 
@@ -51,8 +56,6 @@ Ezy Cursor is intended to be available as a free download on Gumroad.
 If another instance is running, exit it before launching an updated version.
 
 ## Screenshots
-
-<!-- Add screenshots of the tray menu and screen guides here. -->
 
 ## Frequently asked questions
 
