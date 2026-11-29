@@ -41,8 +41,8 @@ Ezy Cursor is intended to be available as a free download on Gumroad.
 
 ## Getting started
 
-1. On Windows x64, run **EzyCursor-Setup.exe**. It includes the .NET 8 Desktop Runtime x64 and installs it offline if needed.
-2. Open **Ezy Cursor** from the Start menu. If you already have .NET 8 Desktop Runtime x64 and a standalone copy of the app, you can run **EzyCursor.exe** directly from its folder.
+1. On Windows x64, run the portable **EzyCursor.exe** from any folder.
+2. If .NET 8 Desktop Runtime x64 is missing, follow the launch prompt to download it from Microsoft. Install the runtime and run **EzyCursor.exe** again.
 3. Click or right-click the Ezy Cursor icon in the Windows notification area.
 4. Choose a cursor under **Cursor shape** and select a guide style if needed.
 5. Adjust colors and the cursor outline in the appearance menu.
@@ -78,7 +78,7 @@ Windows applications may provide their own cursors, overriding the system cursor
 
 ### Does Ezy Cursor require installation?
 
-The setup package installs the app and includes .NET 8 Desktop Runtime x64 for offline installation. If that runtime is already installed, a standalone copy of `EzyCursor.exe` can run directly from a folder.
+Ezy Cursor is portable. Run `EzyCursor.exe` directly from a folder. The app requires .NET 8 Desktop Runtime x64, which you only need to install if it is missing.
 
 ### Where are the settings stored?
 
