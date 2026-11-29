@@ -7,5 +7,6 @@
   * [Ezy Voice Dictation](utilities/ezy-voice-dictation.md)
   * [Ezy Key Cast](utilities/ezy-key-cast.md)
 * [Programs](programs/README.md)
+  * [Ezy Prompt Graph](programs/ezy-prompt-graph.md)
   * [Ezy Lighting Sandbox](programs/ezy-lighting-sandbox.md)
   * [Ezy Graphics Settings Migrator](programs/ezy-graphics-settings-migrator.md)

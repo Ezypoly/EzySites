@@ -11,5 +11,7 @@ Standalone utilities and applications for practical desktop and creative workflo
 
 ## Programs
 
+- [Ezy Prompt Graph](programs/ezy-prompt-graph.md) — build reusable AI prompts from connected text blocks and organize visual references alongside them.
+
 - [Ezy Lighting Sandbox](programs/ezy-lighting-sandbox.md) — explore scene lighting and color palettes in a browser.
 - [Ezy Graphics Settings Migrator](programs/ezy-graphics-settings-migrator.md) — back up and move creative application settings between Windows installations.
