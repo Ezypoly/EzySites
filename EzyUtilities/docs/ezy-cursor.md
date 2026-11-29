@@ -1,0 +1,89 @@
+---
+description: Free portable Windows mouse cursor customizer with crosshair screen guides, precision dot cursors, adjustable colors and outlines for design, alignment and presentations.
+---
+
+# Ezy Cursor — Custom mouse cursors and screen crosshair guides for Windows
+
+Ezy Cursor (also known as EzyCursor) is a portable Windows tray utility that replaces the standard mouse pointer with a customizable cursor and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
+
+## What is Ezy Cursor useful for?
+
+| Use case | How Ezy Cursor helps |
+| --- | --- |
+| 3D modeling and digital art | A small dot or crosshair makes it easier to see the detail beneath the pointer. |
+| UI and UX design | Horizontal and vertical guides provide a quick visual reference when comparing interface elements. |
+| Photoshop, Blender and Unreal Engine workflows | Choose a less intrusive system pointer for detailed work where the application uses the Windows cursor. |
+| Image editing and visual inspection | Compare the alignment of edges, objects and features across an image. |
+| Screen recording and tutorials | A contrasting cursor or ring can make pointer movements easier for viewers to follow, where the recording software captures them. |
+| Finding the mouse pointer | Choose a distinctive shape, color and outline to improve visibility against busy backgrounds. |
+| Desktop alignment and visual measurement | Use a mouse-following crosshair as a visual reference across the screen, without measuring numerical distances. |
+
+## Features
+
+- **14 cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers.
+- **Five screen guide styles:** thin solid, medium solid, dashed, dotted and center gap. Guides can also be disabled.
+- **Independent cursor and guide colors:** customize both using a live hue slider.
+- **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
+- **Context-sensitive cursor control:** keep the standard Windows text I-beam and link hand, or use the selected custom cursor for these roles.
+- **Quick tray controls:** switch custom cursors on or off, change shapes and guides, and optionally start with Windows.
+- **Persistent settings:** your preferences are retained between launches.
+- **Portable operation:** launch from an extracted folder without a conventional installer.
+
+## Why use a custom cursor instead of the default Windows arrow?
+
+A standard arrow works well for general navigation, but its shape can obscure fine visual details. Ezy Cursor lets you select a compact marker or a more visible ring depending on the task. Unlike guides confined to a single editor, its screen overlay provides a visual reference outside individual document canvases. Cursor shapes and guides can be adjusted separately, so you can use a minimal pointer without guides or combine a pointer with a full-screen crosshair when alignment matters.
+
+## Download Ezy Cursor
+
+Ezy Cursor is intended to be available as a free download on Gumroad.
+
+<!-- Add the official Gumroad download link here before promoting the page. -->
+
+## Getting started
+
+1. Download and extract the application archive.
+2. Double-click **Start Ezy Cursor.vbs**. The PowerShell console stays hidden.
+3. Click or right-click the Ezy Cursor icon in the Windows notification area.
+4. Choose a cursor under **Cursor shape** and select a guide style if needed.
+5. Adjust colors and the cursor outline in the appearance menu.
+6. Use **Exit** in the tray menu to close the utility and restore the original Windows cursor settings.
+
+If another instance is running, exit it before launching an updated version.
+
+## Screenshots
+
+<!-- Add screenshots of the tray menu and screen guides here. -->
+
+## Frequently asked questions
+
+### How can I get a full-screen crosshair that follows my mouse on Windows?
+
+Launch Ezy Cursor, open its tray menu and select a guide style. Horizontal and vertical lines follow the mouse pointer. Select **None** to hide them.
+
+### Can I replace the Windows arrow with a small dot or a ring?
+
+Yes. Ezy Cursor offers three dot sizes, ring shapes, crosshairs and several pointer shapes.
+
+### Can I use the screen guides without replacing the standard mouse pointer?
+
+Yes. Turn off **Use custom cursor** and keep the desired guide style enabled.
+
+### Does Ezy Cursor measure distances or snap objects into alignment?
+
+No. Its guides are visual references, not a numerical ruler, snapping tool or replacement for an editor's precision controls.
+
+### Does it work in every application?
+
+Windows applications may provide their own cursors, overriding the system cursor scheme. Application-specific compatibility and capture of cursors or guides in recordings can vary.
+
+### Does Ezy Cursor require installation?
+
+It is a portable Windows utility built for Windows PowerShell 5.1. Run the included VBS launcher from the extracted folder. Runtime files and saved settings are stored in the local application data directory.
+
+### Where are the settings stored?
+
+Generated cursors, `settings.json` and the diagnostic log are stored by default in `%LOCALAPPDATA%\EzyCursorTray`.
+
+### How do I restore the normal Windows mouse cursor?
+
+Disable **Use custom cursor** to switch to standard Windows cursors, or select **Exit** to restore the original cursor settings and close the application.
