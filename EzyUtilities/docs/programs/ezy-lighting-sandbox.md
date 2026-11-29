@@ -2,7 +2,7 @@
 description: Browser-based scene lighting and color palette sandbox for testing key, fill and rim lighting, material roughness, and colors from reference images.
 ---
 
-# EzyLightingSandbox
+# Ezy Lighting Sandbox
 
 Ezy Lighting Sandbox is a browser-based tool for exploring **scene lighting and color palettes** before setting up a full scene in Blender, Unreal Engine or another 3D application. Use it to see how light colors and material choices affect each other.
 
@@ -10,11 +10,17 @@ Ezy Lighting Sandbox is a browser-based tool for exploring **scene lighting and 
 
 A palette generator helps pick swatches. This sandbox puts those colors into a scene preview, where you can compare light roles, brightness, shadows and reflections. Test whether a cool fill preserves a warm key, whether a rim light separates the subject from the background, or how the same scheme reads on metallic and dielectric materials.
 
-- Set key, fill, rim and practical light roles.
-- Compare rough and glossy surfaces using material and roughness controls.
-- Start with a scene plan such as **Portrait**, **Product**, **Golden Hour** or **Noir**, or generate a random scene.
-- Use **Build From Reference** to start from a reference image.
-- Save and reload scenes or settings. Copy the palette as an image or as a color prompt.
+## Features
+
+- **Key, fill, rim and practical lights.** Give each light a role, edit its color and adjust brightness independently. Compare subject contrast, shadow color and separation from the background.
+- **Material response.** Switch between dielectric and metallic surfaces and adjust roughness to see how reflections and highlights affect the palette.
+- **Scene plans and reference images.** Start with **Portrait**, **Product**, **Golden Hour** or **Noir**, generate a random scene, or use **Build From Reference** to start from an image.
+- **Lighting controls.** Adjust global intensity, reflections, ambient light and shadow lift. Advanced controls include falloff, bounce and specular strength.
+- **Reusable palettes and setups.** Save and reload scenes or settings. Copy the palette table as an image or copy the color prompt for another workflow.
+
+## Plan a three-point lighting setup
+
+Start with **Portrait** and use the key light to set the main color and value. Adjust the fill to open the shadows, then set a rim light that separates the subject from the background. Switch the material and vary roughness to check whether highlights overpower the palette. Save the scene if you want to compare another version later.
 
 ## Get started
 

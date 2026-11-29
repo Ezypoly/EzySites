@@ -2,7 +2,7 @@
 description: Local voice typing for Windows with hotkey dictation, audio and video transcription, and offline speech translation after model setup.
 ---
 
-# EzyVoiceDictation
+# Ezy Voice Dictation
 
 Ezy Voice Dictation is a portable Windows speech-to-text tool for **writing by voice** and transcribing audio or video files. It runs recognition locally once the required models are downloaded. Use it to draft notes, dictate into a text editor, or turn recordings into searchable text.
 
@@ -16,6 +16,18 @@ Ezy Voice Dictation is a portable Windows speech-to-text tool for **writing by v
 | Translating selected text | Use a separate hotkey with an installed Argos translation model to replace selected text in place. |
 
 Live dictation produces plain text without subtitle markers. File transcription keeps timestamps for finding passages in the recording. Faster-Whisper uses overlapping chunks for near-live updates, so model size and hardware affect responsiveness. Gemma 3n microphone recognition runs after you stop recording.
+
+## Features
+
+- **Global dictation shortcuts.** Set separate hold-to-talk and toggle shortcuts for regular and translated dictation. Use the tray to keep dictation available while working in another app.
+- **Near-live speech to text.** Faster-Whisper confirms chunks as you speak. Optional silence detection can stop dictation after a pause of your chosen length.
+- **Audio and video batch transcription.** Choose spoken and output languages separately and save timestamped UTF-8 text. Files on mounted cloud or network drives can be used when Windows can access them.
+- **Speech and text translation.** Compatible Whisper models translate speech into English. Optional Gemma 3n models can translate directly into a selected output language. The selected-text shortcut uses a separate local Argos model.
+- **Model management.** Download recognition models, choose the active model and update installed models from the app. Use the smaller models when responsiveness matters and test larger models against your own recordings.
+
+## Dictate a draft or transcribe a recording
+
+For a note or email, place the caret in the target field and use a dictation hotkey. Review recognized text before sending it. For an interview or lecture, open **Files**, select the recording and choose the spoken and output languages. The timestamps in the resulting text help you jump back to a passage in the original recording.
 
 ## Get started
 

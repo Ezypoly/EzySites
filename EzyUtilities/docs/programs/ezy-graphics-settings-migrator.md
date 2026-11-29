@@ -2,13 +2,21 @@
 description: Back up and migrate Windows settings, presets and plug-ins for Blender, Maya, Unreal Engine and other creative apps, with restore preview and rollback.
 ---
 
-# EzyGraphicsSettingsMigrator
+# Ezy Graphics Settings Migrator
 
 Ezy Graphics Settings Migrator, distributed as **Ezy CG Soft Migrator**, is a portable Windows tool for moving creative software settings to a new PC or application version. It discovers supported settings on the current machine and lets you choose which sets to save or restore.
 
 ## Why use it instead of manually copying folders?
 
 Creative applications store user data in different places. The migrator presents discovered profiles, preferences, presets, scripts and plug-ins as separate sets. You can review proposed destinations and see what will be copied or replaced before restoring. The saved copy includes a manifest and SHA-256 checksums, and restore creates a rollback package for affected data.
+
+## Features
+
+- **Discover installed creative apps and settings.** Scan known Windows locations and choose the profiles, presets, scripts or plug-ins you want to move instead of copying a whole user directory.
+- **Save a portable backup.** Store the selected data in a folder with a manifest and checksums. Refresh individual settings sets with **Update saved copy** as your setup changes.
+- **Map settings to another installation.** Review the proposed destination per settings set and edit the path when the detected version is different from the one you want.
+- **Preview and verify before restore.** See which files will be copied or replaced. Payload files are checked against the saved SHA-256 values.
+- **Recover after a restore.** Rollback uses the recovery package created before changes are written. Files changed since the restore can be skipped rather than overwritten or removed.
 
 ## Typical workflows
 
@@ -30,3 +38,7 @@ The scanner covers dozens of Windows creative applications, including Blender, M
 ## Does restoring replace my entire settings folder?
 
 Restore merges the saved files into the destination. Unrelated files are preserved. Existing files and registry values that will be overwritten are captured for rollback.
+
+## Can I move settings to a newer app version?
+
+Review the proposed destination and restore only the categories you need. The migrator copies data between installations. It cannot convert preference formats or make an older native plug-in compatible with a newer host. Keep the source backup and verify the destination application before removing the recovery files.

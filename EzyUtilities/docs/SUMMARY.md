@@ -1,10 +1,11 @@
 # Summary
 
 * [Ezy Utilities](README.md)
-* [Ezy Cursor](ezy-cursor.md)
-* [Ezy Screenshot Frame](ezy-screenshot-frame.md)
-* [EzyVoiceDictation](ezy-voice-dictation.md)
-* [EzyKeyCast](ezy-key-cast.md)
+* [Utilities](utilities/README.md)
+  * [Ezy Cursor](utilities/ezy-cursor.md)
+  * [Ezy Screenshot Frame](utilities/ezy-screenshot-frame.md)
+  * [Ezy Voice Dictation](utilities/ezy-voice-dictation.md)
+  * [Ezy Key Cast](utilities/ezy-key-cast.md)
 * [Programs](programs/README.md)
-  * [EzyLightingSandbox](programs/ezy-lighting-sandbox.md)
-  * [EzyGraphicsSettingsMigrator](programs/ezy-graphics-settings-migrator.md)
+  * [Ezy Lighting Sandbox](programs/ezy-lighting-sandbox.md)
+  * [Ezy Graphics Settings Migrator](programs/ezy-graphics-settings-migrator.md)
