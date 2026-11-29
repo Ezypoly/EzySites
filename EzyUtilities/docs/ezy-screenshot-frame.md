@@ -1,0 +1,64 @@
+---
+description: Capture the same screen area repeatedly on Windows with a reusable screenshot frame, instant clipboard copy, PNG export and built-in annotations.
+---
+
+# Ezy Screenshot Frame
+
+Ezy Screenshot Frame is a portable Windows screenshot tool with a **reusable capture region**. Position and resize the frame over part of your screen, then capture the same area again as the content changes. For a quick one-off screenshot, drag over an area and release to copy it straight to the clipboard.
+
+## What makes a reusable screenshot frame useful?
+
+In a typical drag-to-snip workflow, each screenshot starts with a new selection. Ezy Screenshot Frame lets you define the region once and keep adjusting it until the edges are where you want them. You can then save a PNG, copy the region or send it to your configured image editor using the same framing. The capture and drawing controls sit outside the frame so they leave the selected area visible.
+
+| Use case | How the frame helps |
+| --- | --- |
+| Before-and-after screenshots | Capture matching crops while changing a design, adjusting a render or testing a fix. |
+| Bug reports and QA | Reuse the same region across UI states and mark the problem with an arrow or rectangle. |
+| Tutorials and documentation | Keep screenshots of the same dialog or panel consistently framed across several steps. |
+| Quick feedback in chat | Copy a one-off region directly to the clipboard and paste it into the conversation. |
+| Screenshots with exact dimensions | Enter the capture width and height, then move the frame over the content you need. |
+
+## Choose a capture mode
+
+- **Instant region copy** works like a quick snip. Drag a rectangle and release to copy its contents to the clipboard.
+- **Place persistent frame** starts with the same drag gesture and leaves the frame on screen with its controls. Use it to fine-tune the crop, annotate the region or capture it repeatedly.
+
+At any time during either selection gesture, press **Esc** or right-click to cancel. Click the tray icon to show or hide the frame.
+
+## Save, copy or send to an editor
+
+- **SAVE** writes a PNG to your configured screenshot folder.
+- **COPY** copies the selected region to the clipboard. With the pointer over the frame UI, **Ctrl+C** copies and hides the frame.
+- **SEND** opens the capture in your configured image editor.
+- **OPEN** opens your screenshot folder.
+
+## Annotate the selected area
+
+Choose **Freehand**, **Rectangle**, **Arrow** or **Line** from the drawing toolbar, or press **1–4** while hovering over the frame. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
+
+## Get started on Windows
+
+Run **EzyScreenshotFrame.exe** from a writable folder. The Windows x64 release is self-contained. Right-click the tray icon to configure hotkeys, output folders, capture size and startup behavior. The app stores its settings, including frame geometry, in `settings.json` next to the executable.
+
+| Action | Default shortcut |
+| --- | --- |
+| Copy a newly selected region | **Ctrl+Shift+F11** |
+| Place a reusable screenshot frame | **Alt+Shift+F11** |
+| Show or hide the frame | **Ctrl+Shift+F12** |
+| Save as PNG | **Print Screen** |
+| Copy the framed region | **Ctrl+Print Screen** |
+| Open the capture in an image editor | **Shift+Print Screen** |
+
+## Frequently asked questions
+
+### How do I take multiple screenshots of the exact same area?
+
+Use **Place persistent frame**, position it once and keep it in place while the content changes. Use **SAVE** after each change to capture matching crops.
+
+### Can I copy a screen region without saving a file?
+
+Yes. Use **Instant region copy** for a one-off region, or **COPY** for the area already inside the frame.
+
+### Can I use my own screenshot editor?
+
+Yes. Configure your editor and use **SEND** or **Shift+Print Screen** to open a capture there.
