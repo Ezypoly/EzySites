@@ -2,7 +2,7 @@
 description: Local voice typing for Windows with hotkey dictation, audio and video transcription, and offline speech translation after model setup.
 ---
 
-# Ezy Voice Dictation
+# Ezy Voice Dictation — Offline Voice Typing & Transcription for Windows
 
 Ezy Voice Dictation is a portable Windows speech-to-text tool for **writing by voice** and transcribing audio or video files. It runs recognition locally once the required models are downloaded. Use it to draft notes, dictate into a text editor, or turn recordings into searchable text.
 
@@ -50,3 +50,8 @@ Yes. The file workflow saves timestamped UTF-8 text. Live dictation outputs clea
 ### Can every Whisper model translate speech?
 
 No. Whisper speech translation targets English and needs a compatible multilingual model such as medium or large-v3. Turbo models are for transcription.
+
+## Related tools
+
+- [Ezy Key Cast](ezy-key-cast.md)
+- [Ezy Prompt Graph](../programs/ezy-prompt-graph.md)

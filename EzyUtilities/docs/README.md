@@ -1,6 +1,12 @@
-# Ezy Utilities
+---
+description: Desktop and creative workflow tools for Windows and the browser, including cursor customization, reusable screenshots, local dictation, AI prompt editing and creative software migration.
+---
 
-Standalone utilities and applications for practical desktop and creative workflows.
+# Ezy Utilities — Desktop & Creative Workflow Tools
+
+Standalone utilities and applications for practical desktop and creative workflows, including Windows productivity, screen capture, keyboard demonstrations, local speech recognition, AI prompt design, lighting exploration and creative software migration.
+
+Find a tool by the task you want to accomplish. Each product page explains its features, typical use cases, setup and limitations. Download links are provided on individual pages when available.
 
 ## Utilities
 

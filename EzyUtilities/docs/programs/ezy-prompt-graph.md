@@ -2,7 +2,7 @@
 description: Visual AI prompt builder for reusable text blocks, prompt variations and reference boards, with a browser editor and Windows desktop edition.
 ---
 
-# Ezy Prompt Graph
+# Ezy Prompt Graph — Node-Based AI Prompt Editor
 
 Ezy Prompt Graph is a **node-based AI prompt editor**. Build a prompt from connected text blocks, reuse shared instructions across variations, and keep image and video references next to the text they inform. Use it to plan generative AI projects and copy the assembled prompt into the tool you generate with.
 
@@ -52,3 +52,8 @@ Yes. Connect the same source to multiple Combine nodes, or use a portal to share
 ### Will local videos travel with the graph file?
 
 Dragged media in the desktop edition can reference the original absolute path. Keep the source media available when moving a graph to another computer. Generated job files and clipboard-only videos have separate per-project storage.
+
+## Related tools
+
+- [Ezy Lighting Sandbox](ezy-lighting-sandbox.md)
+- [Ezy Voice Dictation](../utilities/ezy-voice-dictation.md)

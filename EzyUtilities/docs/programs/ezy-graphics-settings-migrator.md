@@ -2,7 +2,7 @@
 description: Back up and migrate Windows settings, presets and plug-ins for Blender, Maya, Unreal Engine and other creative apps, with restore preview and rollback.
 ---
 
-# Ezy Graphics Settings Migrator
+# Ezy Graphics Settings Migrator — Back Up & Transfer Creative Software Settings
 
 Ezy Graphics Settings Migrator, distributed as **Ezy CG Soft Migrator**, is a portable Windows tool for moving creative software settings to a new PC or application version. It discovers supported settings on the current machine and lets you choose which sets to save or restore.
 
@@ -42,3 +42,8 @@ Restore merges the saved files into the destination. Unrelated files are preserv
 ## Can I move settings to a newer app version?
 
 Review the proposed destination and restore only the categories you need. The migrator copies data between installations. It cannot convert preference formats or make an older native plug-in compatible with a newer host. Keep the source backup and verify the destination application before removing the recovery files.
+
+## Related tools
+
+- [Ezy Key Cast](../utilities/ezy-key-cast.md)
+- [Ezy Screenshot Frame](../utilities/ezy-screenshot-frame.md)

@@ -2,7 +2,7 @@
 description: Browser-based scene lighting and color palette sandbox for testing key, fill and rim lighting, material roughness, and colors from reference images.
 ---
 
-# Ezy Lighting Sandbox
+# Ezy Lighting Sandbox — Browser-Based 3D Lighting & Color Palette Simulator
 
 Ezy Lighting Sandbox is a browser-based tool for exploring **scene lighting and color palettes** before setting up a full scene in Blender, Unreal Engine or another 3D application. Use it to see how light colors and material choices affect each other.
 
@@ -29,3 +29,8 @@ Open **Ezy_Color_Scheme.html** in a browser. The current file loads p5.js from a
 ## Can I transfer the lighting setup to my renderer?
 
 Use the palette and scene preview as reference when rebuilding the setup. Rendering engines, exposure settings and material models affect how the colors will look in the final scene.
+
+## Related tools
+
+- [Ezy Prompt Graph](ezy-prompt-graph.md)
+- [Ezy Screenshot Frame](../utilities/ezy-screenshot-frame.md)

@@ -2,7 +2,7 @@
 description: Show keyboard shortcuts on screen in Windows recordings and live demos, map keystrokes to command names, and practice hotkeys with custom presets.
 ---
 
-# Ezy Key Cast
+# Ezy Key Cast — Keyboard Overlay & Hotkey Trainer for Windows
 
 Ezy Key Cast is a Windows keystroke overlay and hotkey trainer for tutorials, streams and live demonstrations. Show the keys you press or display a command name your audience can understand, such as **UNDO** for **Ctrl+Z**.
 
@@ -44,3 +44,8 @@ Yes. Add a mapping such as `Ctrl + Z=UNDO` in the preset's `[DisplayMap]`.
 ### Can I practice only the shortcuts I care about?
 
 Yes. Set the training pool and exercise length in the preset. Exercises can contain 1–12 commands.
+
+## Related tools
+
+- [Ezy Cursor](ezy-cursor.md)
+- [Ezy Screenshot Frame](ezy-screenshot-frame.md)

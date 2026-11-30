@@ -2,7 +2,7 @@
 description: Capture the same screen area repeatedly on Windows with a reusable screenshot frame, instant clipboard copy, PNG export and built-in annotations.
 ---
 
-# Ezy Screenshot Frame
+# Ezy Screenshot Frame — Reusable Screen Capture Regions for Windows
 
 Ezy Screenshot Frame is a portable Windows screenshot tool with a **reusable capture region**. Position and resize the frame over part of your screen, then capture the same area again as the content changes. For a quick one-off screenshot, drag over an area and release to copy it straight to the clipboard.
 
@@ -62,3 +62,8 @@ Yes. Use **Instant region copy** for a one-off region, or **COPY** for the area 
 ### Can I use my own screenshot editor?
 
 Yes. Configure your editor and use **SEND** or **Shift+Print Screen** to open a capture there.
+
+## Related tools
+
+- [Ezy Cursor](ezy-cursor.md)
+- [Ezy Key Cast](ezy-key-cast.md)

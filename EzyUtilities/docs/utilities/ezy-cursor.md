@@ -5,7 +5,7 @@ description: >-
   alignment.
 ---
 
-# Ezy Cursor
+# Ezy Cursor — Windows Cursor Customizer & Screen Crosshair
 
 <figure><img src="../.gitbook/assets/image (2).png" alt="Ezy Cursor controls"><figcaption></figcaption></figure>
 
@@ -55,8 +55,6 @@ Ezy Cursor is intended to be available as a free download on Gumroad.
 
 If another instance is running, exit it before launching an updated version.
 
-## Screenshots
-
 ## Frequently asked questions
 
 ### How can I get a full-screen crosshair that follows my mouse on Windows?
@@ -90,3 +88,8 @@ Generated cursors and `settings.json` are stored by default in `%LOCALAPPDATA%\E
 ### How do I restore the normal Windows mouse cursor?
 
 Disable **Use custom cursor** to switch to standard Windows cursors, or select **Exit** to restore the original cursor settings and close the application.
+
+## Related tools
+
+- [Ezy Key Cast](ezy-key-cast.md)
+- [Ezy Screenshot Frame](ezy-screenshot-frame.md)
