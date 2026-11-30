@@ -1,6 +1,6 @@
 ---
 description: >-
-  Windows mouse cursor customizer with precision dot cursors, mouse-following
+  Windows precision mouse pointer with predefined cursor shapes, mouse-following
   crosshair guides with a center gap, and live color controls for design and
   alignment.
 ---
@@ -9,7 +9,7 @@ description: >-
 
 <figure><img src="../.gitbook/assets/image (2).png" alt="Ezy Cursor controls"><figcaption></figcaption></figure>
 
-Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the standard mouse pointer with a customizable cursor and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
+Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the standard mouse pointer with one of 14 predefined cursor shapes whose colors and outline can be adjusted and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
 
 ## What is Ezy Cursor useful for?
 
@@ -27,7 +27,7 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 
 ## Features
 
-* **14 cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers.
+* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers.
 * **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides.
 * **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
 * **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
@@ -36,7 +36,7 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 * **Persistent settings:** your preferences are retained between launches.
 * **Direct executable:** the C# WinForms app runs from `EzyCursor.exe`. The Slim arrow has a redrawn silhouette with its click point at the tip.
 
-## Why use a custom cursor instead of the default Windows arrow?
+## Why choose an alternative cursor instead of the default Windows arrow?
 
 A standard arrow works well for general navigation, but its shape can obscure fine visual details. Ezy Cursor lets you select a compact marker or a more visible ring depending on the task. Unlike guides confined to a single editor, its screen overlay provides a visual reference outside individual document canvases. Cursor shapes and guides can be adjusted separately, so you can use a minimal pointer without guides or combine a pointer with a full-screen crosshair when alignment matters.
 
@@ -64,6 +64,10 @@ Launch Ezy Cursor, open its tray menu and select a guide style. Horizontal and v
 ### Can I replace the Windows arrow with a small dot or a ring?
 
 Yes. Ezy Cursor offers three dot sizes, ring shapes, crosshairs and several pointer shapes.
+
+### Can I import or draw my own cursor shape?
+
+No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it is not a cursor shape editor.
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 

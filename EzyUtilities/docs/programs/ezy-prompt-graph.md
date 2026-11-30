@@ -1,12 +1,18 @@
 ---
-description: Visual AI prompt builder for reusable text blocks, prompt variations and reference boards, with a browser editor and Windows desktop edition.
+description: Visual workspace for generative AI projects: node-based prompt design, image and video reference boards, shot planning, sequence review and provider-backed generation.
 ---
 
-# Ezy Prompt Graph — Node-Based AI Prompt Editor
+# Ezy Prompt Graph — Visual Workspace for Generative AI
 
-Ezy Prompt Graph is a **node-based AI prompt editor**. Build a prompt from connected text blocks, reuse shared instructions across variations, and keep image and video references next to the text they inform. Use it to plan generative AI projects and copy the assembled prompt into the tool you generate with.
+Ezy Prompt Graph is a **node-based creative workspace for generative AI**, bringing visual research, modular prompt construction, media organization, shot planning and optional AI generation into one connected canvas. Use it as a visual notebook, a reference board, a prompt builder or a workspace for developing an entire image or video project.
 
-## Why build prompts as a graph?
+Unlike a conventional prompt editor, the graph lets you keep the materials that inform a creative decision beside the instructions and generated results. You can organize ideas before choosing a generation provider, then reuse the same graph as the project develops.
+
+## Visual research and reference boards
+
+Use Image, Video and Board nodes to collect and arrange visual references alongside notes and prompt components. Group related material with frames, and use alignment, distribution, snapping and guides to keep larger canvases readable. This makes the workspace useful for moodboards, visual development, concept exploration and comparing media without requiring a generation request.
+
+## Modular prompt construction
 
 A long prompt often mixes things that change at different rates. In an AI video project, the character and visual style may stay the same across several shots while the action, camera movement and framing change. Put each part in a separate text node and connect the parts to a **Combine** node for each shot. When a shared description changes, the connected prompts pick up the edit from the same source.
 
@@ -27,12 +33,32 @@ A long prompt often mixes things that change at different rates. In an AI video 
 - **Graph documents.** Use **Save**, **Save As** and **Open** to work with graph files. The desktop edition keeps projects in separate tabs and provides a **Files** button for the current project's storage.
 - **Optional generation workflow.** Generation nodes and the Jobs panel let you work with provider-backed jobs. OpenRouter credentials for the desktop edition are stored in application settings outside graph JSON.
 
+## AI generation and shot review
+
+Generation nodes and the Jobs panel support optional provider-backed workflows. You can also copy assembled prompts into external tools without using integrated generation. For video projects, connect clips to a Video Combine node to play them in sequence and review how shots work together. Shared prompt blocks help maintain consistent descriptions across shots, but do not guarantee consistency in the generated output.
+
+## Project organization
+
+Save and reopen graph documents as your ideas evolve. In the Windows desktop edition, independent project tabs, a pinned Notes tab and the Files button help organize separate creative projects and access their storage. Linked portals let you reuse information across distant parts of a canvas without duplicating the source.
+
 ## Build a reusable prompt for several shots
 
 1. Create **Text** nodes for the subject, visual style and continuity instructions.
 2. Add a separate **Text** node for the action and camera direction of each shot.
 3. Connect the shared blocks and the shot-specific block to that shot's **Combine** node.
 4. Add a **Board**, **Image** or **Video** node for references. Use **Preview Text** to review the assembled wording and **Copy Text** to use it in your generator.
+
+## Example: from visual research to a shot sequence
+
+1. Collect reference images and clips on a board and add notes about the intended visual direction.
+2. Create shared text nodes describing the subject, environment and style.
+3. Build shot-specific branches for framing, action and camera direction.
+4. Review assembled prompts and generate through a configured provider or copy the text into an external generator.
+5. Bring resulting clips into the workspace and connect them to Video Combine for sequence review.
+
+## Who is it for?
+
+AI filmmakers, cinematic artists, concept artists, art directors and visual researchers can use the same workspace for reference gathering, creative planning, prompt iteration and media review. It is also useful for anyone who needs a flexible visual notebook for a project involving text, images and video.
 
 ## Open the editor
 
