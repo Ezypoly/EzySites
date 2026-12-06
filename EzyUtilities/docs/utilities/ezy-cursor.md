@@ -32,7 +32,8 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 * **Always on top:** the guides stay above other windows, including applications that keep themselves in front, and pause while the tray menu is open.
 * **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
 * **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
-* **Context-sensitive cursor control:** text, links, pen, crosshair, up-arrow and the touch pointers either keep the standard Windows cursors or use the selected shape. Wait, busy, resize and forbidden cursors always stay standard, because replacing them would hide what the system is telling you.
+* **Context-sensitive cursor control:** text, links, pen, crosshair, up-arrow and the touch pointers either keep the standard Windows cursors or use the selected shape. Wait, busy, resize and forbidden cursors always stay standard, because replacing them would hide what the system is telling you. This choice is unavailable while the cursor is drawn by the overlay.
+* **Graphical cursor:** with **Draw cursor in the overlay** enabled the shape is painted by the application instead of being a Windows cursor, so it keeps showing while Windows hides the pointer during typing. Every pointer role is blanked in that mode, so a second cursor never appears.
 * **Quick tray controls:** switch custom cursors on or off, change shapes and guides, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
 * **Persistent settings:** your preferences are retained between launches.
 * **Direct executable:** the C# WinForms app runs from `EzyCursor.exe`. The Slim arrow has a redrawn silhouette with its click point at the tip.
@@ -81,6 +82,10 @@ To keep the guides but hide the pointer, choose **None** as the cursor shape.
 Choose **None** as the cursor shape. The pointer becomes invisible and the crosshair is what you aim with; the usual gap around the pointer position is kept.
 
 While the pointer is hidden the guides always stay on: **None** is disabled in the guide style menu, and if the app starts with the pointer hidden and no guide style it restores the last style used. Otherwise there would be nothing on screen to aim with. Selecting a visible cursor shape again brings **None** back for the guides.
+
+### Why does the pointer disappear when I start typing?
+
+Windows hides the pointer as soon as you type. Turn on **Draw cursor in the overlay** in the tray menu: the shape is then painted by the application rather than by Windows, so it stays visible while typing. In that mode the pointer roles are blanked, so the system cursor does not appear next to the drawn shape. Turn it off to go back to a normal Windows cursor.
 
 ### Does Ezy Cursor measure distances or snap objects into alignment?
 
