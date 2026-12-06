@@ -21,6 +21,8 @@ Live dictation produces plain text without subtitle markers. File transcription 
 
 - **Global dictation shortcuts.** Set separate hold-to-talk and toggle shortcuts for regular and translated dictation. Use the tray to keep dictation available while working in another app.
 - **Near-live speech to text.** Faster-Whisper confirms chunks as you speak. Optional silence detection can stop dictation after a pause of your chosen length.
+- **Transcript panel.** Recognized text stays in the **Live transcript** panel, with **Copy last transcript** and **Clear transcript**, so a dictated passage remains available when insertion into another window is interrupted.
+- **One instance at a time.** Launching the app again brings the running window forward instead of starting a second copy that would compete for the microphone.
 - **Audio and video batch transcription.** Choose spoken and output languages separately and save timestamped UTF-8 text. Files on mounted cloud or network drives can be used when Windows can access them.
 - **Speech and text translation.** Compatible Whisper models translate speech into English. Optional Gemma 3n models can translate directly into a selected output language. The selected-text shortcut uses a separate local Argos model.
 - **Model management.** Download recognition models, choose the active model and update installed models from the app. Use the smaller models when responsiveness matters and test larger models against your own recordings.
@@ -51,7 +53,9 @@ Yes. The file workflow saves timestamped UTF-8 text. Live dictation outputs clea
 
 No. Whisper speech translation targets English and needs a compatible multilingual model such as medium or large-v3. Turbo models are for transcription.
 
-## Related tools
+## Removing the app
 
-- [Ezy Key Cast](ezy-key-cast.md)
-- [Ezy Prompt Graph](../programs/ezy-prompt-graph.md)
+Ezy Voice Dictation runs from a portable folder and installs nothing system-wide. To remove it:
+
+1. Exit it from the tray menu and turn off **Start EzyVoice Dictation with Windows** so the autostart entry is cleared.
+2. Delete the application folder. It also contains the downloaded models and the `data` folder with your settings, so keep a copy first if you intend to move the tool to another computer.

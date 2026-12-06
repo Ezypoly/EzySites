@@ -33,8 +33,8 @@ A long prompt often mixes things that change at different rates. In an AI video 
 - **Linked portals.** Route an input to multiple linked outputs and reuse the same source in different areas of a large graph.
 - **Image, video and reference board nodes.** Keep visual references in the workspace with the prompts. A **Video Combine** node plays connected videos in sequence for review.
 - **Canvas layout controls.** Group related nodes with frames, use alignment and distribution controls, and enable snapping or guides as you lay out the graph.
-- **Graph documents.** Use **Save**, **Save As** and **Open** to work with graph files. The desktop edition keeps projects in separate tabs and provides a **Files** button for the current project's storage.
-- **Optional generation workflow.** Generation nodes and the Jobs panel let you work with provider-backed jobs. OpenRouter credentials for the desktop edition are stored in application settings outside graph JSON.
+- **Graph documents.** Use **Save**, **Save As** and **Open** to work with graph files. Projects live in separate tabs with a pinned Notes tab, and a **Files** button opens the storage folder of the current project.
+- **Optional generation workflow.** Generation nodes and the Jobs panel let you work with provider-backed jobs. OpenRouter credentials are stored in application settings outside graph JSON.
 
 ## AI generation and shot review
 
@@ -42,7 +42,7 @@ Generation nodes and the Jobs panel support optional provider-backed workflows. 
 
 ## Project organization
 
-Save and reopen graph documents as your ideas evolve. In the Windows desktop edition, independent project tabs, a pinned Notes tab and the Files button help organize separate creative projects and access their storage. Linked portals let you reuse information across distant parts of a canvas without duplicating the source.
+Save and reopen graph documents as your ideas evolve. Independent project tabs, a pinned Notes tab and the Files button help organize separate creative projects and access their storage. Linked portals let you reuse information across distant parts of a canvas without duplicating the source.
 
 ## Build a reusable prompt for several shots
 
@@ -63,10 +63,22 @@ Save and reopen graph documents as your ideas evolve. In the Windows desktop edi
 
 AI filmmakers, cinematic artists, concept artists, art directors and visual researchers can use the same workspace for reference gathering, creative planning, prompt iteration and media review. It is also useful for anyone who needs a flexible visual notebook for a project involving text, images and video.
 
-## Open the editor
+## License and activation
 
-- **Browser edition:** open `Ezy_Prompt_Editor_2.0.html` in a modern browser.
-- **Windows desktop edition:** use the supplied **Ezy Prompt Graph** shortcut or `Run_Ezy_Prompt_Graph.cmd`. The Tauri edition uses the system WebView2 and runs without a separate Python bridge.
+Ezy Prompt Graph is a paid application with an offline license key. Editing graphs, saving, importing and the Notes tab work without a license, so you can evaluate the workspace first. **Generation** and video export require activation.
+
+Paste the key into **License** in the toolbar and press **Activate**. Activation needs no network connection — the key is verified locally — and it is stored with the application settings, never inside graph files.
+
+## Get started
+
+Ezy Prompt Graph is a Windows desktop application built on Tauri and the system WebView2, so it runs as a native window without a Python server.
+
+1. Start **Ezy Prompt Graph** from the Start menu after installing it, or run the executable from the portable folder.
+2. The first launch opens a project with a pinned **Notes** tab. Keep one tab per project; **Files** in the toolbar opens the storage folder of the current project.
+3. Build the workspace from **Text**, **Combine**, **Image**, **Video**, **Board** and **Generation** nodes and connect them.
+4. To generate images or video, activate a license with **License** in the toolbar and paste an OpenRouter **API key** into the Generation node.
+
+Projects, generated jobs and media are stored in the application data folder, not next to the executable.
 
 ## Frequently asked questions
 
@@ -74,15 +86,24 @@ AI filmmakers, cinematic artists, concept artists, art directors and visual rese
 
 You can edit a graph and copy its assembled text without sending a generation request. Set up provider access separately if you use a generation feature that requires it.
 
+### Can I try Ezy Prompt Graph before buying?
+
+Yes. Editing, saving and importing work without a license. Generation and video export unlock after you activate a key in the **License** dialog.
+
 ### Can one prompt block feed several versions?
 
 Yes. Connect the same source to multiple Combine nodes, or use a portal to share the source across distant parts of the canvas.
 
 ### Will local videos travel with the graph file?
 
-Dragged media in the desktop edition can reference the original absolute path. Keep the source media available when moving a graph to another computer. Generated job files and clipboard-only videos have separate per-project storage.
+Dragged media can reference the original absolute path. Keep the source media available when moving a graph to another computer. Generated job files and clipboard-only videos have separate per-project storage.
 
-## Related tools
+## Removing the app
 
-- [Ezy Lighting Sandbox](ezy-lighting-sandbox.md)
-- [Ezy Voice Dictation](../utilities/ezy-voice-dictation.md)
+The app keeps your work outside the installation, so removing it does not delete your projects unless you ask it to.
+
+1. If it was installed from an installer, remove it through Windows **Settings → Apps**; a portable copy is enough to delete as a folder.
+2. Open the **License** dialog and press **Remove** if you want the stored key cleared. Nothing has to be released online — licenses are verified locally.
+3. Delete the application data folder `%APPDATA%\com.ezypo.ezypromptgraph`. It holds your projects, the generated jobs and media, the settings file with the OpenRouter API key and the license.
+
+That data folder **is** your project storage: keep it if you plan to return, and delete it only when the graphs and media are no longer needed.

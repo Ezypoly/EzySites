@@ -32,11 +32,13 @@ At any time during either selection gesture, press **Esc** or right-click to can
 - **SEND** opens the capture in your configured image editor.
 - **OPEN** opens your screenshot folder.
 
+Keyboard shortcuts apply while the pointer is over the frame's own controls. Anywhere else, the key reaches the application underneath, so a frame left on screen does not intercept typing, **Esc** or **Ctrl+C** in your other windows.
+
 ## Annotate the selected area
 
-Choose **Freehand**, **Rectangle**, **Arrow** or **Line** from the drawing toolbar, or press **1–4** while hovering over the frame. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
+Choose **Freehand**, **Rectangle**, **Arrow**, **Line** or **Eraser** from the drawing toolbar, or press **1–5** while the pointer is over the frame controls. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
 
-## Get started on Windows
+## Get started
 
 Run **EzyScreenshotFrame.exe** from a writable folder on Windows x64. If .NET 10 Desktop Runtime x64 is missing, the launch dialog offers a download from Microsoft. Right-click the tray icon to configure hotkeys, output folders, capture size and startup behavior. The app stores its settings, including frame geometry, in `settings.json` next to the executable.
 
@@ -63,7 +65,11 @@ Yes. Use **Instant region copy** for a one-off region, or **COPY** for the area 
 
 Yes. Configure your editor and use **SEND** or **Shift+Print Screen** to open a capture there.
 
-## Related tools
+## Removing the app
 
-- [Ezy Cursor](ezy-cursor.md)
-- [Ezy Key Cast](ezy-key-cast.md)
+Ezy Screenshot Frame is portable, so it has no entry in Windows **Settings → Apps**. To remove it completely:
+
+1. Exit it from the tray menu.
+2. Turn off **Run at Windows startup**. This clears the registry entry and any shortcut the app placed in your Startup folder.
+3. Delete `EzyScreenshotFrame.exe` and its `settings.json`.
+4. Optionally delete `%TEMP%\EzyScreenshotFrame`, where **SEND** keeps temporary captures.

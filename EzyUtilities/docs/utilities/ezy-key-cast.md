@@ -33,6 +33,8 @@ Select a preset for the app, map the actions you will explain and choose the mon
 
 Run **EzyKeyCastTrainer.exe** on Windows 10 or 11. The native app requires neither AutoHotkey nor .NET. Right-click its tray icon to choose a preset, configure the display or open **Training**. Left-click the tray icon to pause or resume the overlay.
 
+Close the app from the tray menu, or press **Ctrl+Alt+Shift+Q**. That shortcut is global, so it works while another application is focused; the app warns you if another program already owns the combination.
+
 Use **Edit active preset** to edit its INI file. The app reloads saved changes automatically. Copy a bundled example under a new name before modifying it. Presets control appearance, displayed labels and the training pool.
 
 ## Frequently asked questions
@@ -45,7 +47,10 @@ Yes. Add a mapping such as `Ctrl + Z=UNDO` in the preset's `[DisplayMap]`.
 
 Yes. Set the training pool and exercise length in the preset. Exercises can contain 1–12 commands.
 
-## Related tools
+## Removing the app
 
-- [Ezy Cursor](ezy-cursor.md)
-- [Ezy Screenshot Frame](ezy-screenshot-frame.md)
+Ezy Key Cast needs no installer. To remove it:
+
+1. Exit it from the tray menu, or press **Ctrl+Alt+Shift+Q**.
+2. Turn off the start-with-Windows option in its settings so the autostart entry is removed.
+3. Delete `EzyKeyCastTrainer.exe` and the `Ezy Key Cast Trainer` folder in `%APPDATA%`, which holds the settings and your presets.

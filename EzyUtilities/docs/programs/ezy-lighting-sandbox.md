@@ -16,7 +16,7 @@ A palette generator helps pick swatches. This sandbox puts those colors into a s
 - **Material response.** Switch between dielectric and metallic surfaces and adjust roughness to see how reflections and highlights affect the palette.
 - **Scene plans and reference images.** Start with **Portrait**, **Product**, **Golden Hour** or **Noir**, generate a random scene, or use **Build From Reference** to start from an image.
 - **Lighting controls.** Adjust global intensity, reflections, ambient light and shadow lift. Advanced controls include falloff, bounce and specular strength.
-- **Reusable palettes and setups.** Save and reload scenes or settings. Copy the palette table as an image or copy the color prompt for another workflow.
+- **Reusable palettes and setups.** Save and reload scenes or settings; the current scene is also kept automatically between visits. Copy the palette table as an image or copy the color prompt for another workflow.
 
 ## Plan a three-point lighting setup
 
@@ -24,13 +24,12 @@ Start with **Portrait** and use the key light to set the main color and value. A
 
 ## Get started
 
-Open **Ezy_Color_Scheme.html** in a browser. The current file loads p5.js from a CDN, so it needs network access to load that dependency. Choose a scene plan, adjust the lights and material, then export the palette when it reads the way you want.
+Open **Ezy_Color_Scheme.html** in a browser. The page is a single self-contained file: the rendering library is embedded, so it works offline and needs no network access. Choose a scene plan, adjust the lights and material, then export the palette when it reads the way you want. The working scene is kept automatically and restored the next time you open the page.
 
 ## Can I transfer the lighting setup to my renderer?
 
 Use the palette and scene preview as reference when rebuilding the setup. Rendering engines, exposure settings and material models affect how the colors will look in the final scene.
 
-## Related tools
+## Removing the app
 
-- [Ezy Prompt Graph](ezy-prompt-graph.md)
-- [Ezy Screenshot Frame](../utilities/ezy-screenshot-frame.md)
+The sandbox is a single HTML file with no installer and no background process, so deleting the file removes the tool. Your scenes and settings stay in the browser's storage for that page: clear the site data for `Ezy_Color_Scheme.html` if you want those removed as well.

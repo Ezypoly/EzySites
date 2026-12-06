@@ -9,7 +9,7 @@ description: >-
 
 <figure><img src="../.gitbook/assets/image (2).png" alt="Ezy Cursor controls"><figcaption></figcaption></figure>
 
-Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the standard mouse pointer with one of 14 predefined cursor shapes whose colors and outline can be adjusted and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
+Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the standard mouse pointer with one of 14 predefined cursor shapes whose colors and outline can be adjusted, can hide the pointer entirely, and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
 
 ## What is Ezy Cursor useful for?
 
@@ -27,11 +27,12 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 
 ## Features
 
-* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers.
-* **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides.
+* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers. **None** at the top of the list hides the pointer completely.
+* **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides while a cursor shape is visible; when the pointer itself is hidden, the guides stay on automatically.
+* **Always on top:** the guides stay above other windows, including applications that keep themselves in front, and pause while the tray menu is open.
 * **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
 * **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
-* **Context-sensitive cursor control:** keep the standard Windows text I-beam and link hand, or use the selected custom cursor for these roles.
+* **Context-sensitive cursor control:** text, links, pen, crosshair, up-arrow and the touch pointers either keep the standard Windows cursors or use the selected shape. Wait, busy, resize and forbidden cursors always stay standard, because replacing them would hide what the system is telling you.
 * **Quick tray controls:** switch custom cursors on or off, change shapes and guides, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
 * **Persistent settings:** your preferences are retained between launches.
 * **Direct executable:** the C# WinForms app runs from `EzyCursor.exe`. The Slim arrow has a redrawn silhouette with its click point at the tip.
@@ -44,22 +45,22 @@ A standard arrow works well for general navigation, but its shape can obscure fi
 
 Ezy Cursor is intended to be available as a free download on Gumroad.
 
-## Getting started
+## Get started
 
 1. On Windows x64, run the portable **EzyCursor.exe** from any folder.
 2. If .NET 8 Desktop Runtime x64 is missing, follow the launch prompt to download it from Microsoft. Install the runtime and run **EzyCursor.exe** again.
 3. Click or right-click the Ezy Cursor icon in the Windows notification area.
-4. Choose a cursor under **Cursor shape** and select a guide style if needed.
+4. Choose a cursor under **Cursor shape** — **None** sits at the top and hides the pointer — then select a guide style if needed.
 5. Adjust colors and the cursor outline in the appearance menu.
 6. Use **Exit** in the tray menu to close the utility and restore the original Windows cursor settings.
 
-If another instance is running, exit it before launching an updated version.
+Launching the app a second time brings the running copy forward instead of starting another one. Exit it before replacing the executable with a newer build.
 
 ## Frequently asked questions
 
 ### How can I get a full-screen crosshair that follows my mouse on Windows?
 
-Launch Ezy Cursor, open its tray menu and select a guide style. Horizontal and vertical lines follow the mouse pointer and stop short of its center. Select **None** to hide them.
+Launch Ezy Cursor, open its tray menu and select a guide style. Horizontal and vertical lines follow the mouse pointer and stop short of its center. Select **None** to hide them while a cursor shape is visible.
 
 ### Can I replace the Windows arrow with a small dot or a ring?
 
@@ -71,7 +72,15 @@ No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it i
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 
-Yes. Turn off **Use custom cursor** and keep the desired guide style enabled.
+Not while the custom cursor is off. **Use custom cursor** is the master switch: turning it off returns the standard Windows pointer and switches the guides off with it. Switching it back on restores the guide style you had before.
+
+To keep the guides but hide the pointer, choose **None** as the cursor shape.
+
+### Can I hide the mouse pointer and work with only the guides?
+
+Choose **None** as the cursor shape. The pointer becomes invisible and the crosshair is what you aim with; the usual gap around the pointer position is kept.
+
+While the pointer is hidden the guides always stay on: **None** is disabled in the guide style menu, and if the app starts with the pointer hidden and no guide style it restores the last style used. Otherwise there would be nothing on screen to aim with. Selecting a visible cursor shape again brings **None** back for the guides.
 
 ### Does Ezy Cursor measure distances or snap objects into alignment?
 
@@ -87,13 +96,26 @@ Ezy Cursor is portable. Run `EzyCursor.exe` directly from a folder. The app requ
 
 ### Where are the settings stored?
 
-Generated cursors and `settings.json` are stored by default in `%LOCALAPPDATA%\EzyCursorTray`.
+Generated cursors, `settings.json`, `originals.json` (the saved original cursor scheme) and a diagnostic `EzyCursor.log` are stored in `%LOCALAPPDATA%\EzyCursorTray`.
 
 ### How do I restore the normal Windows mouse cursor?
 
-Disable **Use custom cursor** to switch to standard Windows cursors, or select **Exit** to restore the original cursor settings and close the application.
+Disable **Use custom cursor** to switch to standard Windows cursors; the guides are switched off with it. Or select **Exit** to restore the original cursor settings and close the application. Ezy Cursor also repairs cursor values left behind by a session that was closed abruptly.
 
-## Related tools
+## Removing the app
 
-- [Ezy Key Cast](ezy-key-cast.md)
-- [Ezy Screenshot Frame](ezy-screenshot-frame.md)
+Choose **Uninstall…** at the bottom of the tray menu. It removes the whole application in one step:
+
+1. restores the normal Windows cursors, including values left behind by a session that was closed abruptly;
+2. removes the **Start with Windows** entry;
+3. deletes `%LOCALAPPDATA%\EzyCursorTray`, which holds the settings, the saved original cursor scheme, the log and the generated cursor files;
+4. asks whether to delete `EzyCursor.exe` as well — the file disappears a few seconds after the application closes.
+
+To remove the application by hand instead:
+
+1. Choose **Exit** in the tray menu so the normal cursors are restored.
+2. Clear **Start with Windows** in the tray menu.
+3. Delete `EzyCursor.exe`.
+4. Delete `%LOCALAPPDATA%\EzyCursorTray`.
+
+Deleting only the executable is not enough: the autostart entry keeps pointing at a missing file, the settings folder stays behind, and if the application was closed while a custom cursor was active, Windows keeps pointing at generated cursor files inside that folder.
