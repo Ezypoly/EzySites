@@ -29,6 +29,10 @@ A basic keystroke overlay shows the keys pressed. Ezy Key Cast can map combinati
 
 Select a preset for the app, map the actions you will explain and choose the monitor your recorder captures. Position the overlay where it leaves important controls visible. Record a quick preview to check that the overlay appears in your capture mode. Pause it from the tray when you finish the demonstration.
 
+## Download Ezy Key Cast
+
+Ezy Key Cast is a free download on [Gumroad](https://ezypoly.gumroad.com/l/ufoczm).
+
 ## Get started
 
 Run **EzyKeyCast.exe** on Windows 10 or 11. The native app requires neither AutoHotkey nor .NET. Right-click its tray icon to choose a preset, configure the display or open **Training**. Left-click the tray icon to pause or resume the overlay.
