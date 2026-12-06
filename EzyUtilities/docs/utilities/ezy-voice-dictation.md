@@ -1,32 +1,38 @@
 ---
-description: Local voice typing for Windows with hotkey dictation, audio and video transcription, and offline speech translation after model setup.
+description: >-
+  Local voice typing for Windows with hotkey dictation, audio and video
+  transcription, and offline speech translation after model setup.
 ---
 
-# Ezy Voice Dictation — Offline Voice Typing & Transcription for Windows
+# Ezy Voice Dictation
 
 Ezy Voice Dictation is a portable Windows speech-to-text tool for **writing by voice** and transcribing audio or video files. It runs recognition locally once the required models are downloaded. Use it to draft notes, dictate into a text editor, or turn recordings into searchable text.
 
+
+
+<figure><img src="../.gitbook/assets/Screenshot_2026-12-06_14-51-12-003 (1).png" alt=""><figcaption></figcaption></figure>
+
 ## Why use it?
 
-| Use case | How it helps |
-| --- | --- |
-| Voice typing in Windows apps | Start dictation with a global hold or toggle hotkey and paste confirmed text as you speak. |
-| Transcribing audio and video | Process files in batches and save timestamped UTF-8 text. |
-| Dictating into English | Use a compatible multilingual Whisper model to translate spoken audio into English. |
-| Translating selected text | Use a separate hotkey with an installed Argos translation model to replace selected text in place. |
+| Use case                     | How it helps                                                                                       |
+| ---------------------------- | -------------------------------------------------------------------------------------------------- |
+| Voice typing in Windows apps | Start dictation with a global hold or toggle hotkey and paste confirmed text as you speak.         |
+| Transcribing audio and video | Process files in batches and save timestamped UTF-8 text.                                          |
+| Dictating into English       | Use a compatible multilingual Whisper model to translate spoken audio into English.                |
+| Translating selected text    | Use a separate hotkey with an installed Argos translation model to replace selected text in place. |
 
 Live dictation produces plain text without subtitle markers. File transcription keeps timestamps for finding passages in the recording. Faster-Whisper uses overlapping chunks for near-live updates, so model size and hardware affect responsiveness. Gemma 3n microphone recognition runs after you stop recording.
 
 ## Features
 
-- **Global dictation shortcuts.** Set separate hold-to-talk and toggle shortcuts for regular and translated dictation. Use the tray to keep dictation available while working in another app.
-- **Near-live speech to text.** Faster-Whisper confirms chunks as you speak. Optional silence detection can stop dictation after a pause of your chosen length.
-- **Transcript panel.** Recognized text stays in the **Live transcript** panel, with **Copy last transcript** and **Clear transcript**, so a dictated passage remains available when insertion into another window is interrupted.
-- **One instance at a time.** Launching the app again brings the running window forward instead of starting a second copy that would compete for the microphone.
-- **Audio and video batch transcription.** Choose spoken and output languages separately and save timestamped UTF-8 text. Files on mounted cloud or network drives can be used when Windows can access them.
-- **Speech and text translation.** Compatible Whisper models translate speech into English. Optional Gemma 3n models can translate directly into a selected output language. The selected-text shortcut uses a separate local Argos model.
-- **Model management.** Download recognition models, choose the active model and update installed models from the app. Use the smaller models when responsiveness matters and test larger models against your own recordings.
-- **Optional GPU acceleration.** The app ships with the CPU libraries; **Download CUDA support** adds the GPU ones on demand and **Device** offers them after a restart. On a machine without them the list stays at `auto` and `cpu`.
+* **Global dictation shortcuts.** Set separate hold-to-talk and toggle shortcuts for regular and translated dictation. Use the tray to keep dictation available while working in another app.
+* **Near-live speech to text.** Faster-Whisper confirms chunks as you speak. Optional silence detection can stop dictation after a pause of your chosen length.
+* **Transcript panel.** Recognized text stays in the **Live transcript** panel, with **Copy last transcript** and **Clear transcript**, so a dictated passage remains available when insertion into another window is interrupted.
+* **One instance at a time.** Launching the app again brings the running window forward instead of starting a second copy that would compete for the microphone.
+* **Audio and video batch transcription.** Choose spoken and output languages separately and save timestamped UTF-8 text. Files on mounted cloud or network drives can be used when Windows can access them.
+* **Speech and text translation.** Compatible Whisper models translate speech into English. Optional Gemma 3n models can translate directly into a selected output language. The selected-text shortcut uses a separate local Argos model.
+* **Model management.** Download recognition models, choose the active model and update installed models from the app. Use the smaller models when responsiveness matters and test larger models against your own recordings.
+* **Optional GPU acceleration.** The app ships with the CPU libraries; **Download CUDA support** adds the GPU ones on demand and **Device** offers them after a restart. On a machine without them the list stays at `auto` and `cpu`.
 
 ## Dictate a draft or transcribe a recording
 
