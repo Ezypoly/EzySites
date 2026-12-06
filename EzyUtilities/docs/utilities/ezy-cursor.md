@@ -71,7 +71,9 @@ No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it i
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 
-Yes. Turn off **Use custom cursor** and keep the desired guide style enabled.
+Yes. Turn off **Use custom cursor** and keep the desired guide style enabled; the guides keep following the pointer while Windows shows its normal cursor.
+
+While the custom cursor is off, the guides always stay on: **None** is disabled in the guide menu, and if the app starts with the cursor off and no guide style it restores the last style used. Otherwise the tray would have no visible effect. Enabling the custom cursor again brings **None** back.
 
 ### Does Ezy Cursor measure distances or snap objects into alignment?
 
