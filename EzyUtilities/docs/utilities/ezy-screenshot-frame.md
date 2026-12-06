@@ -32,11 +32,11 @@ At any time during either selection gesture, press **Esc** or right-click to can
 ## Save, copy or send to an editor
 
 - **SAVE** writes a PNG to your configured screenshot folder.
-- **COPY** copies the selected region to the clipboard. With the pointer over the frame UI, **Ctrl+C** copies and hides the frame.
+- **COPY** copies the selected region to the clipboard. With the pointer over the frame, **Ctrl+C** copies and hides the frame.
 - **SEND** opens the capture in your configured image editor.
 - **OPEN** opens your screenshot folder.
 
-**Esc**, **Ctrl+C** and **Ctrl+Z** apply while the pointer is over the frame's own controls. Anywhere else, the key reaches the application underneath, so a frame left on screen does not intercept typing in your other windows.
+**Esc**, **Ctrl+C** and **Ctrl+Z** apply anywhere over the frame as well, the capture area included. Outside the frame the key reaches the application underneath, so shortcuts in your other windows keep working.
 
 ## Annotate the selected area
 
