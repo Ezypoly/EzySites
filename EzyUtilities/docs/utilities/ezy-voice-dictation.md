@@ -26,6 +26,7 @@ Live dictation produces plain text without subtitle markers. File transcription 
 - **Audio and video batch transcription.** Choose spoken and output languages separately and save timestamped UTF-8 text. Files on mounted cloud or network drives can be used when Windows can access them.
 - **Speech and text translation.** Compatible Whisper models translate speech into English. Optional Gemma 3n models can translate directly into a selected output language. The selected-text shortcut uses a separate local Argos model.
 - **Model management.** Download recognition models, choose the active model and update installed models from the app. Use the smaller models when responsiveness matters and test larger models against your own recordings.
+- **Optional GPU acceleration.** The app ships with the CPU libraries; **Download CUDA support** adds the GPU ones on demand and **Device** offers them after a restart. On a machine without them the list stays at `auto` and `cpu`.
 
 ## Dictate a draft or transcribe a recording
 
@@ -37,7 +38,15 @@ For a note or email, place the caret in the target field and use a dictation hot
 2. In **Models & Runtime**, download and select a recognition model.
 3. Open **Live Dictation** and configure your hold or toggle hotkeys. Use **Files** for batch transcription.
 
-Internet access is needed to download and update models. Faster-Whisper can use compatible NVIDIA CUDA libraries or fall back to CPU. Keep the portable folder together when moving it between computers and include physical model files if you want to run without downloading them again.
+The download is about 300 MB and contains no speech models: they are fetched on first use, and internet access is needed only for downloads and updates. Keep the portable folder together when moving it between computers, and include the model folders if you want to run without downloading them again.
+
+## Models and the GPU
+
+Speech models are not shipped with the app. In **Models & Runtime**, pick one in **Available models** and press **Download selected model**; installed models leave that list, and **Update installed models** refreshes everything already installed. Each model remembers its own folder, so a portable copy can carry them along.
+
+The build is also shipped without the NVIDIA CUDA libraries, because they add roughly two gigabytes and most computers cannot use them. If your machine has an NVIDIA card, press **Download CUDA support** in the same tab: the app fetches the matching PyTorch wheel from the official PyTorch index (about 1.9 GB), copies the GPU libraries next to the bundled ones and asks you to restart. The address is derived from the PyTorch version inside the app, so it always matches the build.
+
+Without those libraries **Device** shows only `auto` and `cpu`, so the app never offers a runtime it cannot run. `auto` uses the GPU when it is present and falls back to CPU int8 otherwise.
 
 ## Frequently asked questions
 
@@ -52,6 +61,10 @@ Yes. The file workflow saves timestamped UTF-8 text. Live dictation outputs clea
 ### Can every Whisper model translate speech?
 
 No. Whisper speech translation targets English and needs a compatible multilingual model such as medium or large-v3. Turbo models are for transcription.
+
+### Does it work without an NVIDIA graphics card?
+
+Yes. CPU recognition is the default and needs nothing extra; the CUDA support download only makes long recordings finish faster.
 
 ## Removing the app
 
