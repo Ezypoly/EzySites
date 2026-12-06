@@ -89,6 +89,16 @@ Yes. Connect the same source to multiple Combine nodes, or use a portal to share
 
 Dragged media in the desktop edition can reference the original absolute path. Keep the source media available when moving a graph to another computer. Generated job files and clipboard-only videos have separate per-project storage.
 
+## Removing the app
+
+The desktop edition keeps your work outside the installation, so removing the app does not delete your projects unless you ask it to.
+
+1. If it was installed from an installer, remove it through Windows **Settings → Apps**; a portable copy is enough to delete as a folder.
+2. Open the **License** dialog and press **Remove** if you want the stored key cleared. Nothing has to be released online — licenses are verified locally.
+3. Delete the application data folder `%APPDATA%\com.ezypo.ezypromptgraph`. It holds your projects, the generated jobs and media, the settings file with the OpenRouter API key and the license.
+
+That data folder **is** your project storage: keep it if you plan to return, and delete it only when the graphs and media are no longer needed.
+
 ## Related tools
 
 - [Ezy Lighting Sandbox](ezy-lighting-sandbox.md)

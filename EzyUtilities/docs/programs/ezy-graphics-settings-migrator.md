@@ -43,6 +43,14 @@ Restore merges the saved files into the destination. Unrelated files are preserv
 
 Review the proposed destination and restore only the categories you need. The migrator copies data between installations. It cannot convert preference formats or make an older native plug-in compatible with a newer host. Keep the source backup and verify the destination application before removing the recovery files.
 
+## Removing the app
+
+Ezy CG Soft Migrator is portable. To remove it:
+
+1. Delete `EzyCGSoftMigrator.exe`.
+2. Delete `%LOCALAPPDATA%\EzyCGSoftMigrator` to clear the remembered paths, appearance and selection memory.
+3. Saved copies, rollback packages and anything restored into your applications are ordinary files and folders. The migrator does not delete them for you: remove them yourself once you no longer need them. Rollback packages are created in `Documents\EzyCGSoftMigrator Rollbacks`.
+
 ## Related tools
 
 - [Ezy Key Cast](../utilities/ezy-key-cast.md)

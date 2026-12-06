@@ -47,6 +47,14 @@ Yes. Add a mapping such as `Ctrl + Z=UNDO` in the preset's `[DisplayMap]`.
 
 Yes. Set the training pool and exercise length in the preset. Exercises can contain 1–12 commands.
 
+## Removing the app
+
+Ezy Key Cast needs no installer. To remove it:
+
+1. Exit it from the tray menu, or press **Ctrl+Alt+Shift+Q**.
+2. Turn off the start-with-Windows option in its settings so the autostart entry is removed.
+3. Delete `EzyKeyCastTrainer.exe` and the `Ezy Key Cast Trainer` folder in `%APPDATA%`, which holds the settings and your presets.
+
 ## Related tools
 
 - [Ezy Cursor](ezy-cursor.md)

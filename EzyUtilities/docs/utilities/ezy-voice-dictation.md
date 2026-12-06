@@ -53,6 +53,13 @@ Yes. The file workflow saves timestamped UTF-8 text. Live dictation outputs clea
 
 No. Whisper speech translation targets English and needs a compatible multilingual model such as medium or large-v3. Turbo models are for transcription.
 
+## Removing the app
+
+Ezy Voice Dictation runs from a portable folder and installs nothing system-wide. To remove it:
+
+1. Exit it from the tray menu and turn off **Start EzyVoice Dictation with Windows** so the autostart entry is cleared.
+2. Delete the application folder. It also contains the downloaded models and the `data` folder with your settings, so keep a copy first if you intend to move the tool to another computer.
+
 ## Related tools
 
 - [Ezy Key Cast](ezy-key-cast.md)

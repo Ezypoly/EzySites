@@ -30,6 +30,10 @@ Open **Ezy_Color_Scheme.html** in a browser. The page is a single self-contained
 
 Use the palette and scene preview as reference when rebuilding the setup. Rendering engines, exposure settings and material models affect how the colors will look in the final scene.
 
+## Removing the app
+
+The sandbox is a single HTML file with no installer and no background process, so deleting the file removes the tool. Your scenes and settings stay in the browser's storage for that page: clear the site data for `Ezy_Color_Scheme.html` if you want those removed as well.
+
 ## Related tools
 
 - [Ezy Prompt Graph](ezy-prompt-graph.md)

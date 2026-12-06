@@ -102,11 +102,23 @@ Generated cursors, `settings.json`, `originals.json` (the saved original cursor 
 
 Disable **Use custom cursor** to switch to standard Windows cursors; the guides are switched off with it. Or select **Exit** to restore the original cursor settings and close the application. Ezy Cursor also repairs cursor values left behind by a session that was closed abruptly.
 
-### How do I uninstall Ezy Cursor?
+## Uninstall
 
-Choose **Uninstall…** at the bottom of the tray menu. It restores the normal Windows cursors, removes the **Start with Windows** entry, deletes the settings folder and offers to delete `EzyCursor.exe` itself.
+Choose **Uninstall…** at the bottom of the tray menu. It removes the whole application in one step:
 
-Deleting only the executable is not enough: the autostart entry and the folder above remain, and if the app was closed while a custom cursor was active, Windows keeps pointing at generated cursor files in that folder.
+1. restores the normal Windows cursors, including values left behind by a session that was closed abruptly;
+2. removes the **Start with Windows** entry;
+3. deletes `%LOCALAPPDATA%\EzyCursorTray`, which holds the settings, the saved original cursor scheme, the log and the generated cursor files;
+4. asks whether to delete `EzyCursor.exe` as well — the file disappears a few seconds after the application closes.
+
+To remove the application by hand instead:
+
+1. Choose **Exit** in the tray menu so the normal cursors are restored.
+2. Clear **Start with Windows** in the tray menu.
+3. Delete `EzyCursor.exe`.
+4. Delete `%LOCALAPPDATA%\EzyCursorTray`.
+
+Deleting only the executable is not enough: the autostart entry keeps pointing at a missing file, the settings folder stays behind, and if the application was closed while a custom cursor was active, Windows keeps pointing at generated cursor files inside that folder.
 
 ## Related tools
 

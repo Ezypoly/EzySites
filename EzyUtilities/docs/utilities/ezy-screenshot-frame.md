@@ -65,6 +65,15 @@ Yes. Use **Instant region copy** for a one-off region, or **COPY** for the area 
 
 Yes. Configure your editor and use **SEND** or **Shift+Print Screen** to open a capture there.
 
+## Removing the app
+
+Ezy Screenshot Frame is portable, so it has no entry in Windows **Settings → Apps**. To remove it completely:
+
+1. Exit it from the tray menu.
+2. Turn off **Run at Windows startup**. This clears the registry entry and any shortcut the app placed in your Startup folder.
+3. Delete `EzyScreenshotFrame.exe` and its `settings.json`.
+4. Optionally delete `%TEMP%\EzyScreenshotFrame`, where **SEND** keeps temporary captures.
+
 ## Related tools
 
 - [Ezy Cursor](ezy-cursor.md)
