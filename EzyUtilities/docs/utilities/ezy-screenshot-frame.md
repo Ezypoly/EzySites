@@ -35,7 +35,7 @@ At any time during either selection gesture, press **Esc** or right-click to can
 - **COPY** copies the selected region to the clipboard. With the pointer over the frame, **Ctrl+C** copies and hides the frame.
 - **SEND** opens the capture in your configured image editor.
 - **OPEN** opens your screenshot folder.
-- **The size field** shows the capture width and height. Click it, type the size as `800x600`, and press **Enter**; **Esc** cancels. The frame resizes in place, so you never leave the capture to set it up.
+- **The width and height fields** in the action toolbar set the capture size. Click one, type the value, and press **Enter**; **Tab** moves to the other field and **Esc** cancels. The frame resizes in place, so you never leave the capture to set it up.
 
 **Esc**, **Ctrl+C** and **Ctrl+Z** apply anywhere over the frame as well, the capture area included. Outside the frame the key reaches the application underneath, so shortcuts in your other windows keep working.
 
