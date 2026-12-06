@@ -45,7 +45,7 @@ A standard arrow works well for general navigation, but its shape can obscure fi
 
 Ezy Cursor is intended to be available as a free download on Gumroad.
 
-## Getting started
+## Get started
 
 1. On Windows x64, run the portable **EzyCursor.exe** from any folder.
 2. If .NET 8 Desktop Runtime x64 is missing, follow the launch prompt to download it from Microsoft. Install the runtime and run **EzyCursor.exe** again.
@@ -102,7 +102,7 @@ Generated cursors, `settings.json`, `originals.json` (the saved original cursor 
 
 Disable **Use custom cursor** to switch to standard Windows cursors; the guides are switched off with it. Or select **Exit** to restore the original cursor settings and close the application. Ezy Cursor also repairs cursor values left behind by a session that was closed abruptly.
 
-## Uninstall
+## Removing the app
 
 Choose **Uninstall…** at the bottom of the tray menu. It removes the whole application in one step:
 

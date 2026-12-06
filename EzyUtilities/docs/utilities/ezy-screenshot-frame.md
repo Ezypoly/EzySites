@@ -38,7 +38,7 @@ Keyboard shortcuts apply while the pointer is over the frame's own controls. Any
 
 Choose **Freehand**, **Rectangle**, **Arrow**, **Line** or **Eraser** from the drawing toolbar, or press **1–5** while the pointer is over the frame controls. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
 
-## Get started on Windows
+## Get started
 
 Run **EzyScreenshotFrame.exe** from a writable folder on Windows x64. If .NET 10 Desktop Runtime x64 is missing, the launch dialog offers a download from Microsoft. Right-click the tray icon to configure hotkeys, output folders, capture size and startup behavior. The app stores its settings, including frame geometry, in `settings.json` next to the executable.
 

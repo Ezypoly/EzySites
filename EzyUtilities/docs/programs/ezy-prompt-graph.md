@@ -30,8 +30,8 @@ A long prompt often mixes things that change at different rates. In an AI video 
 - **Linked portals.** Route an input to multiple linked outputs and reuse the same source in different areas of a large graph.
 - **Image, video and reference board nodes.** Keep visual references in the workspace with the prompts. A **Video Combine** node plays connected videos in sequence for review.
 - **Canvas layout controls.** Group related nodes with frames, use alignment and distribution controls, and enable snapping or guides as you lay out the graph.
-- **Graph documents.** Use **Save**, **Save As** and **Open** to work with graph files. The desktop edition keeps projects in separate tabs and provides a **Files** button for the current project's storage.
-- **Optional generation workflow.** Generation nodes and the Jobs panel let you work with provider-backed jobs. OpenRouter credentials for the desktop edition are stored in application settings outside graph JSON.
+- **Graph documents.** Use **Save**, **Save As** and **Open** to work with graph files. Projects live in separate tabs with a pinned Notes tab, and a **Files** button opens the storage folder of the current project.
+- **Optional generation workflow.** Generation nodes and the Jobs panel let you work with provider-backed jobs. OpenRouter credentials are stored in application settings outside graph JSON.
 
 ## AI generation and shot review
 
@@ -39,7 +39,7 @@ Generation nodes and the Jobs panel support optional provider-backed workflows. 
 
 ## Project organization
 
-Save and reopen graph documents as your ideas evolve. In the Windows desktop edition, independent project tabs, a pinned Notes tab and the Files button help organize separate creative projects and access their storage. Linked portals let you reuse information across distant parts of a canvas without duplicating the source.
+Save and reopen graph documents as your ideas evolve. Independent project tabs, a pinned Notes tab and the Files button help organize separate creative projects and access their storage. Linked portals let you reuse information across distant parts of a canvas without duplicating the source.
 
 ## Build a reusable prompt for several shots
 
@@ -66,10 +66,16 @@ Ezy Prompt Graph is a paid application with an offline license key. Editing grap
 
 Paste the key into **License** in the toolbar and press **Activate**. Activation needs no network connection — the key is verified locally — and it is stored with the application settings, never inside graph files.
 
-## Open the editor
+## Get started
 
-- **Browser edition:** open `Ezy_Prompt_Editor_2.0.html` in a modern browser.
-- **Windows desktop edition:** use the supplied **Ezy Prompt Graph** shortcut or `Run_Ezy_Prompt_Graph.cmd`. The Tauri edition uses the system WebView2 and runs without a separate Python bridge.
+Ezy Prompt Graph is a Windows desktop application built on Tauri and the system WebView2, so it runs as a native window without a Python server.
+
+1. Start **Ezy Prompt Graph** from the Start menu after installing it, or run the executable from the portable folder.
+2. The first launch opens a project with a pinned **Notes** tab. Keep one tab per project; **Files** in the toolbar opens the storage folder of the current project.
+3. Build the workspace from **Text**, **Combine**, **Image**, **Video**, **Board** and **Generation** nodes and connect them.
+4. To generate images or video, activate a license with **License** in the toolbar and paste an OpenRouter **API key** into the Generation node.
+
+Projects, generated jobs and media are stored in the application data folder, not next to the executable.
 
 ## Frequently asked questions
 
@@ -87,11 +93,11 @@ Yes. Connect the same source to multiple Combine nodes, or use a portal to share
 
 ### Will local videos travel with the graph file?
 
-Dragged media in the desktop edition can reference the original absolute path. Keep the source media available when moving a graph to another computer. Generated job files and clipboard-only videos have separate per-project storage.
+Dragged media can reference the original absolute path. Keep the source media available when moving a graph to another computer. Generated job files and clipboard-only videos have separate per-project storage.
 
 ## Removing the app
 
-The desktop edition keeps your work outside the installation, so removing the app does not delete your projects unless you ask it to.
+The app keeps your work outside the installation, so removing it does not delete your projects unless you ask it to.
 
 1. If it was installed from an installer, remove it through Windows **Settings → Apps**; a portable copy is enough to delete as a folder.
 2. Open the **License** dialog and press **Remove** if you want the stored key cleared. Nothing has to be released online — licenses are verified locally.
