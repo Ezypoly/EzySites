@@ -37,6 +37,8 @@ At any time during either selection gesture, press **Esc** or right-click to can
 - **OPEN** opens your screenshot folder.
 - **The width and height fields** in the action toolbar set the capture size. Click one, type the value, and press **Enter**; **Tab** moves to the other field and **Esc** cancels. The frame resizes in place, so you never leave the capture to set it up.
 
+Hotkeys are global while the frame is on screen: save, copy and send work from any application and are released when the frame hides. Showing the frame, the instant region copy and placing a frame stay available while the app runs.
+
 **Esc**, **Ctrl+C** and **Ctrl+Z** apply anywhere over the frame as well, the capture area included. Outside the frame the key reaches the application underneath, so shortcuts in your other windows keep working.
 
 ## Annotate the selected area
