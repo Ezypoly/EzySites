@@ -1,5 +1,8 @@
 ---
-description: Visual workspace for generative AI projects: node-based prompt design, image and video reference boards, shot planning, sequence review and provider-backed generation.
+description: >-
+  Visual workspace for generative AI projects: node-based prompt design, image
+  and video reference boards, shot planning, sequence review and
+  provider-backed generation.
 ---
 
 # Ezy Prompt Graph — Visual Workspace for Generative AI
