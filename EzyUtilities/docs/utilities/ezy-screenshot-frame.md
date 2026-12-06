@@ -45,6 +45,10 @@ Hotkeys are global while the frame is on screen: save, copy and send work from a
 
 Choose **Freehand**, **Rectangle**, **Arrow**, **Line** or **Eraser** from the drawing toolbar, where every button shows the tool itself, or press **1–5** with the pointer anywhere over the frame, the capture area included. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
 
+## Download Ezy Screenshot Frame
+
+Ezy Screenshot Frame is a free download on [Gumroad](https://ezypoly.gumroad.com/l/ndnpym).
+
 ## Get started
 
 Run **EzyScreenshotFrame.exe** from a writable folder on Windows x64. If .NET 10 Desktop Runtime x64 is missing, the launch dialog offers a download from Microsoft. Right-click the tray icon for the frame actions, the folders, the theme, hotkeys and startup behavior. The app stores its settings, including frame geometry, in `settings.json` next to the executable.
