@@ -15,9 +15,9 @@ Find a tool by the task you want to accomplish. Each product page explains its f
 - [Ezy Voice Dictation](utilities/ezy-voice-dictation.md) — local voice typing, speech translation and audio or video transcription on Windows.
 - [Ezy Key Cast](utilities/ezy-key-cast.md) — an on-screen keyboard shortcut overlay and a trainer for custom keymaps.
 
-## VIP
+## Programs
 
-- [Ezy Prompt Graph](programs/ezy-prompt-graph.md) — a visual workspace for generative AI projects, combining modular prompts, image and video references, shot planning, sequence review and optional generation.
+- [Ezy Prompt Graph (VIP)](programs/ezy-prompt-graph.md) — a visual workspace for generative AI projects, combining modular prompts, image and video references, shot planning, sequence review and optional generation.
 
-- [Ezy Lighting Sandbox](programs/ezy-lighting-sandbox.md) — explore scene lighting and color palettes in a browser.
-- [Ezy Graphics Settings Migrator](programs/ezy-graphics-settings-migrator.md) — back up and move creative application settings between Windows installations.
+- [Ezy Lighting Sandbox (VIP)](programs/ezy-lighting-sandbox.md) — explore scene lighting and color palettes in a browser.
+- [Ezy Graphics Settings Migrator (VIP)](programs/ezy-graphics-settings-migrator.md) — back up and move creative application settings between Windows installations.
