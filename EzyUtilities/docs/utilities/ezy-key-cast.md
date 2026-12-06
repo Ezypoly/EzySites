@@ -33,6 +33,8 @@ Select a preset for the app, map the actions you will explain and choose the mon
 
 Run **EzyKeyCastTrainer.exe** on Windows 10 or 11. The native app requires neither AutoHotkey nor .NET. Right-click its tray icon to choose a preset, configure the display or open **Training**. Left-click the tray icon to pause or resume the overlay.
 
+Close the app from the tray menu, or press **Ctrl+Alt+Shift+Q**. That shortcut is global, so it works while another application is focused; the app warns you if another program already owns the combination.
+
 Use **Edit active preset** to edit its INI file. The app reloads saved changes automatically. Copy a bundled example under a new name before modifying it. Presets control appearance, displayed labels and the training pool.
 
 ## Frequently asked questions

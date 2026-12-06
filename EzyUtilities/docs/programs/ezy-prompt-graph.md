@@ -60,6 +60,12 @@ Save and reopen graph documents as your ideas evolve. In the Windows desktop edi
 
 AI filmmakers, cinematic artists, concept artists, art directors and visual researchers can use the same workspace for reference gathering, creative planning, prompt iteration and media review. It is also useful for anyone who needs a flexible visual notebook for a project involving text, images and video.
 
+## License and activation
+
+Ezy Prompt Graph is a paid application with an offline license key. Editing graphs, saving, importing and the Notes tab work without a license, so you can evaluate the workspace first. **Generation** and video export require activation.
+
+Paste the key into **License** in the toolbar and press **Activate**. Activation needs no network connection — the key is verified locally — and it is stored with the application settings, never inside graph files.
+
 ## Open the editor
 
 - **Browser edition:** open `Ezy_Prompt_Editor_2.0.html` in a modern browser.
@@ -70,6 +76,10 @@ AI filmmakers, cinematic artists, concept artists, art directors and visual rese
 ### Do I need an API key to build prompts?
 
 You can edit a graph and copy its assembled text without sending a generation request. Set up provider access separately if you use a generation feature that requires it.
+
+### Can I try Ezy Prompt Graph before buying?
+
+Yes. Editing, saving and importing work without a license. Generation and video export unlock after you activate a key in the **License** dialog.
 
 ### Can one prompt block feed several versions?
 

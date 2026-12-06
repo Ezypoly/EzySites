@@ -87,11 +87,17 @@ Ezy Cursor is portable. Run `EzyCursor.exe` directly from a folder. The app requ
 
 ### Where are the settings stored?
 
-Generated cursors and `settings.json` are stored by default in `%LOCALAPPDATA%\EzyCursorTray`.
+Generated cursors, `settings.json`, `originals.json` (the saved original cursor scheme) and a diagnostic `EzyCursor.log` are stored in `%LOCALAPPDATA%\EzyCursorTray`.
 
 ### How do I restore the normal Windows mouse cursor?
 
-Disable **Use custom cursor** to switch to standard Windows cursors, or select **Exit** to restore the original cursor settings and close the application.
+Disable **Use custom cursor** to switch to standard Windows cursors, or select **Exit** to restore the original cursor settings and close the application. Ezy Cursor also repairs cursor values left behind by a session that was closed abruptly.
+
+### How do I uninstall Ezy Cursor?
+
+Choose **Uninstall…** at the bottom of the tray menu. It restores the normal Windows cursors, removes the **Start with Windows** entry, deletes the settings folder and offers to delete `EzyCursor.exe` itself.
+
+Deleting only the executable is not enough: the autostart entry and the folder above remain, and if the app was closed while a custom cursor was active, Windows keeps pointing at generated cursor files in that folder.
 
 ## Related tools
 

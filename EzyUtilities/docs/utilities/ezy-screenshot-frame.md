@@ -32,9 +32,11 @@ At any time during either selection gesture, press **Esc** or right-click to can
 - **SEND** opens the capture in your configured image editor.
 - **OPEN** opens your screenshot folder.
 
+Keyboard shortcuts apply while the pointer is over the frame's own controls. Anywhere else, the key reaches the application underneath, so a frame left on screen does not intercept typing, **Esc** or **Ctrl+C** in your other windows.
+
 ## Annotate the selected area
 
-Choose **Freehand**, **Rectangle**, **Arrow** or **Line** from the drawing toolbar, or press **1–4** while hovering over the frame. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
+Choose **Freehand**, **Rectangle**, **Arrow**, **Line** or **Eraser** from the drawing toolbar, or press **1–5** while the pointer is over the frame controls. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
 
 ## Get started on Windows
 

@@ -21,6 +21,8 @@ Live dictation produces plain text without subtitle markers. File transcription 
 
 - **Global dictation shortcuts.** Set separate hold-to-talk and toggle shortcuts for regular and translated dictation. Use the tray to keep dictation available while working in another app.
 - **Near-live speech to text.** Faster-Whisper confirms chunks as you speak. Optional silence detection can stop dictation after a pause of your chosen length.
+- **Transcript panel.** Recognized text stays in the **Live transcript** panel, with **Copy last transcript** and **Clear transcript**, so a dictated passage remains available when insertion into another window is interrupted.
+- **One instance at a time.** Launching the app again brings the running window forward instead of starting a second copy that would compete for the microphone.
 - **Audio and video batch transcription.** Choose spoken and output languages separately and save timestamped UTF-8 text. Files on mounted cloud or network drives can be used when Windows can access them.
 - **Speech and text translation.** Compatible Whisper models translate speech into English. Optional Gemma 3n models can translate directly into a selected output language. The selected-text shortcut uses a separate local Argos model.
 - **Model management.** Download recognition models, choose the active model and update installed models from the app. Use the smaller models when responsiveness matters and test larger models against your own recordings.
