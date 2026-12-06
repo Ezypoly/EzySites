@@ -7,13 +7,15 @@ description: >-
 
 # Ezy Cursor
 
-<figure><img src="../.gitbook/assets/image (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Untitled-1.png" alt=""><figcaption></figcaption></figure>
+
+
 
 <figure><img src="../.gitbook/assets/image (2).png" alt="Ezy Cursor controls"><figcaption></figcaption></figure>
 
 Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the standard mouse pointer with one of 14 predefined cursor shapes whose colors and outline can be adjusted, can hide the pointer entirely, and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
 
-<figure><img src="../.gitbook/assets/image (3).png" alt="Ezy Cursor preview" width="470"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3).png" alt="Ezy Cursor preview"><figcaption></figcaption></figure>
 
 ## What is Ezy Cursor useful for?
 
