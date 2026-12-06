@@ -51,9 +51,9 @@ Run **EzyScreenshotFrame.exe** from a writable folder on Windows x64. If .NET 10
 
 | Action | Default shortcut |
 | --- | --- |
-| Copy a newly selected region | **Ctrl+Shift+F11** |
+| Copy a newly selected region | **Win+Alt+S** |
 | Place a reusable screenshot frame | **Alt+Shift+F11** |
-| Show or hide the frame | **Ctrl+Shift+F12** |
+| Show or hide the frame | **Ctrl+Print Screen** |
 | Save as PNG | **Ctrl+Alt+S** |
 | Copy the framed region | **Ctrl+Alt+C** |
 | Open the capture in an image editor | **Ctrl+Alt+E** |
