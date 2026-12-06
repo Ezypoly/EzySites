@@ -27,7 +27,7 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 
 ## Features
 
-* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers.
+* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers. **None** hides the pointer completely.
 * **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides.
 * **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
 * **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
@@ -71,9 +71,13 @@ No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it i
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 
-Yes. Turn off **Use custom cursor** and keep the desired guide style enabled; the guides keep following the pointer while Windows shows its normal cursor.
+Yes. Turn off **Use custom cursor** to keep the normal Windows pointer and your system cursor scheme, with the guides still following it.
 
-While the custom cursor is off, the guides always stay on: **None** is disabled in the guide menu, and if the app starts with the cursor off and no guide style it restores the last style used. Otherwise the tray would have no visible effect. Enabling the custom cursor again brings **None** back.
+### Can I hide the mouse pointer and work with only the guides?
+
+Choose **None** as the cursor shape. The pointer becomes invisible, the crosshair is what you aim with, and the lines cross at the pointer position instead of leaving a gap.
+
+While the pointer is hidden the guides always stay on: **None** is disabled in the guide style menu, and if the app starts with the pointer hidden and no guide style it restores the last style used. Otherwise there would be nothing on screen to aim with. Selecting a visible cursor shape again brings **None** back for the guides.
 
 ### Does Ezy Cursor measure distances or snap objects into alignment?
 
