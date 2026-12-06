@@ -47,7 +47,7 @@ A standard arrow works well for general navigation, but its shape can obscure fi
 
 ## Download Ezy Cursor
 
-Ezy Cursor is intended to be available as a free download on Gumroad.<br>
+Ezy Cursor is a free download on Gumroad.<br>
 
 ## Get started
 
