@@ -50,8 +50,3 @@ Ezy CG Soft Migrator is portable. To remove it:
 1. Delete `EzyCGSoftMigrator.exe`.
 2. Delete `%LOCALAPPDATA%\EzyCGSoftMigrator` to clear the remembered paths, appearance and selection memory.
 3. Saved copies, rollback packages and anything restored into your applications are ordinary files and folders. The migrator does not delete them for you: remove them yourself once you no longer need them. Rollback packages are created in `Documents\EzyCGSoftMigrator Rollbacks`.
-
-## Related tools
-
-- [Ezy Key Cast](../utilities/ezy-key-cast.md)
-- [Ezy Screenshot Frame](../utilities/ezy-screenshot-frame.md)

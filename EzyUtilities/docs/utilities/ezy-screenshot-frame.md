@@ -73,8 +73,3 @@ Ezy Screenshot Frame is portable, so it has no entry in Windows **Settings → A
 2. Turn off **Run at Windows startup**. This clears the registry entry and any shortcut the app placed in your Startup folder.
 3. Delete `EzyScreenshotFrame.exe` and its `settings.json`.
 4. Optionally delete `%TEMP%\EzyScreenshotFrame`, where **SEND** keeps temporary captures.
-
-## Related tools
-
-- [Ezy Cursor](ezy-cursor.md)
-- [Ezy Key Cast](ezy-key-cast.md)

@@ -119,8 +119,3 @@ To remove the application by hand instead:
 4. Delete `%LOCALAPPDATA%\EzyCursorTray`.
 
 Deleting only the executable is not enough: the autostart entry keeps pointing at a missing file, the settings folder stays behind, and if the application was closed while a custom cursor was active, Windows keeps pointing at generated cursor files inside that folder.
-
-## Related tools
-
-- [Ezy Key Cast](ezy-key-cast.md)
-- [Ezy Screenshot Frame](ezy-screenshot-frame.md)

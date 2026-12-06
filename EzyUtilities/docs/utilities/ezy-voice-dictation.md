@@ -59,8 +59,3 @@ Ezy Voice Dictation runs from a portable folder and installs nothing system-wide
 
 1. Exit it from the tray menu and turn off **Start EzyVoice Dictation with Windows** so the autostart entry is cleared.
 2. Delete the application folder. It also contains the downloaded models and the `data` folder with your settings, so keep a copy first if you intend to move the tool to another computer.
-
-## Related tools
-
-- [Ezy Key Cast](ezy-key-cast.md)
-- [Ezy Prompt Graph](../programs/ezy-prompt-graph.md)

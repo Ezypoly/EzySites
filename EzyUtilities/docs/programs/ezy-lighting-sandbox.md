@@ -33,8 +33,3 @@ Use the palette and scene preview as reference when rebuilding the setup. Render
 ## Removing the app
 
 The sandbox is a single HTML file with no installer and no background process, so deleting the file removes the tool. Your scenes and settings stay in the browser's storage for that page: clear the site data for `Ezy_Color_Scheme.html` if you want those removed as well.
-
-## Related tools
-
-- [Ezy Prompt Graph](ezy-prompt-graph.md)
-- [Ezy Screenshot Frame](../utilities/ezy-screenshot-frame.md)

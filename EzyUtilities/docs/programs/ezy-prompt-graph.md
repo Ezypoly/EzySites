@@ -104,8 +104,3 @@ The app keeps your work outside the installation, so removing it does not delete
 3. Delete the application data folder `%APPDATA%\com.ezypo.ezypromptgraph`. It holds your projects, the generated jobs and media, the settings file with the OpenRouter API key and the license.
 
 That data folder **is** your project storage: keep it if you plan to return, and delete it only when the graphs and media are no longer needed.
-
-## Related tools
-
-- [Ezy Lighting Sandbox](ezy-lighting-sandbox.md)
-- [Ezy Voice Dictation](../utilities/ezy-voice-dictation.md)
