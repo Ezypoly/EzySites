@@ -6,6 +6,8 @@ description: Capture the same screen area repeatedly on Windows with a reusable 
 
 Ezy Screenshot Frame is a portable Windows screenshot tool with a **reusable capture region**. Position and resize the frame over part of your screen, then capture the same area again as the content changes. For a quick one-off screenshot, drag over an area and release to copy it straight to the clipboard.
 
+<figure><img src="../.gitbook/assets/screenshot-frame-anatomy.png" alt="The frame border carries the toolbars; the middle is the capture area"><figcaption>The border holds the controls, the capture area in the middle stays free.</figcaption></figure>
+
 ## What makes a reusable screenshot frame useful?
 
 In a typical drag-to-snip workflow, each screenshot starts with a new selection. Ezy Screenshot Frame lets you define the region once and keep adjusting it until the edges are where you want them. You can then save a PNG, copy the region or send it to your configured image editor using the same framing. The capture and drawing controls sit outside the frame so they leave the selected area visible.
@@ -24,6 +26,8 @@ In a typical drag-to-snip workflow, each screenshot starts with a new selection.
 - **Place persistent frame** starts with the same drag gesture and leaves the frame on screen with its controls. Use it to fine-tune the crop, annotate the region or capture it repeatedly.
 
 At any time during either selection gesture, press **Esc** or right-click to cancel. Click the tray icon to show or hide the frame.
+
+<figure><img src="../.gitbook/assets/screenshot-frame-modes.png" alt="Instant region copy and the persistent frame"><figcaption>Both start with the same drag; the difference is what stays on screen.</figcaption></figure>
 
 ## Save, copy or send to an editor
 
