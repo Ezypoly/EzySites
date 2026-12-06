@@ -27,7 +27,7 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 
 ## Features
 
-* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers. **None** hides the pointer completely.
+* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers. **None** at the top of the list hides the pointer completely.
 * **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides.
 * **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
 * **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
@@ -71,7 +71,7 @@ No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it i
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 
-Not while the custom cursor is off. **Use custom cursor** is the master switch: turning it off returns the standard Windows pointer and switches the guides off with it.
+Not while the custom cursor is off. **Use custom cursor** is the master switch: turning it off returns the standard Windows pointer and switches the guides off with it. Switching it back on restores the guide style you had before.
 
 To keep the guides but hide the pointer, choose **None** as the cursor shape.
 
