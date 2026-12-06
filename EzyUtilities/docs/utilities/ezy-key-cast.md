@@ -1,29 +1,39 @@
 ---
-description: Show keyboard shortcuts on screen in Windows recordings and live demos, map keystrokes to command names, and practice hotkeys with custom presets.
+description: >-
+  Show keyboard shortcuts on screen in Windows recordings and live demos, map
+  keystrokes to command names, and practice hotkeys with custom presets.
 ---
 
-# Ezy Key Cast — Keyboard Overlay & Hotkey Trainer for Windows
+# Ezy Key Cast
+
+<figure><img src="../.gitbook/assets/Screenshot_2026-12-06_15-30-17-769.png" alt=""><figcaption></figcaption></figure>
+
+
 
 Ezy Key Cast is a Windows keystroke overlay and hotkey trainer for tutorials, streams and live demonstrations. Show the keys you press or display a command name your audience can understand, such as **UNDO** for **Ctrl+Z**.
 
+
+
+<figure><img src="../.gitbook/assets/Screenshot_2026-12-06_15-29-14-473.png" alt=""><figcaption></figcaption></figure>
+
 ## When it helps
 
-| Use case | How it helps |
-| --- | --- |
-| Blender or design tutorials | Turn shortcuts into action labels such as MOVE, ROTATE and SCALE. |
-| Screen recordings and live demos | Place the overlay on the monitor you use for the demonstration. |
-| Learning a new keymap | Build a training pool from the shortcuts you want to practice. |
-| Switching between workflows | Keep separate presets for editing, modeling and other applications. |
+| Use case                         | How it helps                                                        |
+| -------------------------------- | ------------------------------------------------------------------- |
+| Blender or design tutorials      | Turn shortcuts into action labels such as MOVE, ROTATE and SCALE.   |
+| Screen recordings and live demos | Place the overlay on the monitor you use for the demonstration.     |
+| Learning a new keymap            | Build a training pool from the shortcuts you want to practice.      |
+| Switching between workflows      | Keep separate presets for editing, modeling and other applications. |
 
 A basic keystroke overlay shows the keys pressed. Ezy Key Cast can map combinations to readable labels, hide individual combinations and keep the mappings with each preset. Unmapped keys still show their normal labels. Standalone modifiers can be shown or hidden, with per-preset exceptions.
 
 ## Features
 
-- **On-screen keystrokes.** Show keyboard combinations during demonstrations. Target all displays or one selected monitor and choose English key labels or the current Windows layout.
-- **Command names per application.** Map physical keys or combinations to labels such as **SAVE AS**. Use an empty label to hide a specific shortcut. Standalone modifiers have their own display setting.
-- **Overlay styling.** Set position, font size, colors, opacity, fade timing and effects per preset. Adjust the overlay so it stays readable over the application you are demonstrating.
-- **Hotkey practice.** Build an exercise from a comma-separated pool of your own keys and combinations. Use short exercises for a new keymap or a longer set to rehearse related commands.
-- **Editable presets.** Keep separate INI files for each workflow. Bundled examples include Blender, OBS Studio, DaVinci Resolve and ZBrush.
+* **On-screen keystrokes.** Show keyboard combinations during demonstrations. Target all displays or one selected monitor and choose English key labels or the current Windows layout.
+* **Command names per application.** Map physical keys or combinations to labels such as **SAVE AS**. Use an empty label to hide a specific shortcut. Standalone modifiers have their own display setting.
+* **Overlay styling.** Set position, font size, colors, opacity, fade timing and effects per preset. Adjust the overlay so it stays readable over the application you are demonstrating.
+* **Hotkey practice.** Build an exercise from a comma-separated pool of your own keys and combinations. Use short exercises for a new keymap or a longer set to rehearse related commands.
+* **Editable presets.** Keep separate INI files for each workflow. Bundled examples include Blender, OBS Studio, DaVinci Resolve and ZBrush.
 
 ## Show keyboard input in a tutorial
 
