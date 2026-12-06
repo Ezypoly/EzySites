@@ -48,6 +48,10 @@ The build is also shipped without the NVIDIA CUDA libraries, because they add ro
 
 Without those libraries **Device** shows only `auto` and `cpu`, so the app never offers a runtime it cannot run. `auto` uses the GPU when it is present and falls back to CPU int8 otherwise.
 
+## Download Ezy Voice Dictation
+
+Ezy Voice Dictation is a free download on [Gumroad](https://ezypoly.gumroad.com/l/nuoie).
+
 ## Frequently asked questions
 
 ### Can I dictate without sending audio to a cloud service?
