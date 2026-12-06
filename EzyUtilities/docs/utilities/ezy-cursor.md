@@ -71,11 +71,13 @@ No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it i
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 
-Yes. Turn off **Use custom cursor** to keep the normal Windows pointer and your system cursor scheme, with the guides still following it.
+Not while the custom cursor is off. **Use custom cursor** is the master switch: turning it off returns the standard Windows pointer and switches the guides off with it.
+
+To keep the guides but hide the pointer, choose **None** as the cursor shape.
 
 ### Can I hide the mouse pointer and work with only the guides?
 
-Choose **None** as the cursor shape. The pointer becomes invisible, the crosshair is what you aim with, and the lines cross at the pointer position instead of leaving a gap.
+Choose **None** as the cursor shape. The pointer becomes invisible and the crosshair is what you aim with; the usual gap around the pointer position is kept.
 
 While the pointer is hidden the guides always stay on: **None** is disabled in the guide style menu, and if the app starts with the pointer hidden and no guide style it restores the last style used. Otherwise there would be nothing on screen to aim with. Selecting a visible cursor shape again brings **None** back for the guides.
 
