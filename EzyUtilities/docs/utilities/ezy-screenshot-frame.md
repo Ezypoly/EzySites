@@ -45,7 +45,7 @@ Choose **Freehand**, **Rectangle**, **Arrow**, **Line** or **Eraser** from the d
 
 ## Get started
 
-Run **EzyScreenshotFrame.exe** from a writable folder on Windows x64. If .NET 10 Desktop Runtime x64 is missing, the launch dialog offers a download from Microsoft. Right-click the tray icon to configure hotkeys, output folders, capture size and startup behavior. The app stores its settings, including frame geometry, in `settings.json` next to the executable.
+Run **EzyScreenshotFrame.exe** from a writable folder on Windows x64. If .NET 10 Desktop Runtime x64 is missing, the launch dialog offers a download from Microsoft. Right-click the tray icon for the frame actions, the folders, the theme, hotkeys and startup behavior. The app stores its settings, including frame geometry, in `settings.json` next to the executable.
 
 | Action | Default shortcut |
 | --- | --- |
