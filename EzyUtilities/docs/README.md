@@ -15,7 +15,7 @@ Find a tool by the task you want to accomplish. Each product page explains its f
 - [Ezy Voice Dictation](utilities/ezy-voice-dictation.md) — local voice typing, speech translation and audio or video transcription on Windows.
 - [Ezy Key Cast](utilities/ezy-key-cast.md) — an on-screen keyboard shortcut overlay and a trainer for custom keymaps.
 
-## Programs
+## VIP
 
 - [Ezy Prompt Graph](programs/ezy-prompt-graph.md) — a visual workspace for generative AI projects, combining modular prompts, image and video references, shot planning, sequence review and optional generation.
 

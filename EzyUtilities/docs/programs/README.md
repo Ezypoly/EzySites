@@ -1,4 +1,4 @@
-# Programs
+# VIP
 
 Tools for organizing generative AI projects, planning scene lighting and moving creative software settings between Windows installations.
 
