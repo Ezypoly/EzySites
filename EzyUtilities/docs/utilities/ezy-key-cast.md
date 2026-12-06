@@ -6,7 +6,7 @@ description: >-
 
 # Ezy Key Cast
 
-<figure><img src="../.gitbook/assets/keycast-card.png" alt="The overlay card showing a key combination"><figcaption>The card shows the keys as you press them, over whatever you are recording.</figcaption></figure>
+<figure><img src="../.gitbook/assets/Screenshot_2026-12-06_15-30-17-769.png" alt=""><figcaption></figcaption></figure>
 
 
 
@@ -14,7 +14,7 @@ Ezy Key Cast is a Windows keystroke overlay and hotkey trainer for tutorials, st
 
 
 
-<figure><img src="../.gitbook/assets/keycast-history.png" alt="Command names instead of raw keys"><figcaption>With a display map, combinations read as the command they trigger.</figcaption></figure>
+<figure><img src="../.gitbook/assets/Screenshot_2026-12-06_15-29-14-473.png" alt=""><figcaption></figcaption></figure>
 
 ## When it helps
 
