@@ -33,7 +33,7 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 * **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
 * **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
 * **Context-sensitive cursor control:** text, links, pen, crosshair, up-arrow and the touch pointers either keep the standard Windows cursors or use the selected shape. Wait, busy, resize and forbidden cursors always stay standard, because replacing them would hide what the system is telling you. This choice is unavailable while the cursor is drawn by the overlay.
-* **Graphical cursor:** with **Draw cursor in the overlay** enabled the shape is painted by the application instead of being a Windows cursor, so it keeps showing while Windows hides the pointer during typing. Every pointer role is blanked in that mode, so a second cursor never appears.
+* **Graphical cursor:** with **Draw cursor in the overlay** enabled the shape is painted by the application instead of being a Windows cursor, so it keeps showing while Windows hides the pointer during typing. Every pointer role is blanked in that mode, so a second cursor never appears, and the shape is drawn at the display scale of the monitor the pointer is on.
 * **Quick tray controls:** switch custom cursors on or off, change shapes and guides, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
 * **Persistent settings:** your preferences are retained between launches.
 * **Direct executable:** the C# WinForms app runs from `EzyCursor.exe`. The Slim arrow has a redrawn silhouette with its click point at the tip.
@@ -85,7 +85,7 @@ While the pointer is hidden the guides always stay on: **None** is disabled in t
 
 ### Why does the pointer disappear when I start typing?
 
-Windows hides the pointer as soon as you type. Turn on **Draw cursor in the overlay** in the tray menu: the shape is then painted by the application rather than by Windows, so it stays visible while typing. In that mode the pointer roles are blanked, so the system cursor does not appear next to the drawn shape. Turn it off to go back to a normal Windows cursor.
+Windows hides the pointer as soon as you type. Turn on **Draw cursor in the overlay** in the tray menu: the shape is then painted by the application rather than by Windows, so it stays visible while typing. In that mode the pointer roles are blanked, so the system cursor does not appear next to the drawn shape, and the shape is scaled to the display scale of the monitor under the pointer. Turn it off to go back to a normal Windows cursor.
 
 ### Does Ezy Cursor measure distances or snap objects into alignment?
 
