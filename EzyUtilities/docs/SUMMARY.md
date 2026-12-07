@@ -1,6 +1,4 @@
 # Summary
-
-* [Ezy Utilities](README.md)
 * [Ezy Cursor](utilities/ezy-cursor.md)
 * [Ezy Screenshot Frame](utilities/ezy-screenshot-frame.md)
 * [Ezy Voice Dictation](utilities/ezy-voice-dictation.md)
