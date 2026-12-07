@@ -6,3 +6,7 @@
 * [Ezy Prompt Graph (VIP)](programs/ezy-prompt-graph.md)
 * [Ezy Lighting Sandbox (VIP)](programs/ezy-lighting-sandbox.md)
 * [Ezy Graphics Settings Migrator (VIP)](programs/ezy-graphics-settings-migrator.md)
+* [Guides](guides/README.md)
+  * [Show key presses while recording](guides/show-key-presses-on-screen.md)
+  * [Screenshot the same area](guides/screenshot-same-area.md)
+  * [Dictate offline on Windows](guides/offline-dictation.md)
