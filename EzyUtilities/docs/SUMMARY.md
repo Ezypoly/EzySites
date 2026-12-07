@@ -10,3 +10,4 @@
   * [Show key presses while recording](guides/show-key-presses-on-screen.md)
   * [Screenshot the same area](guides/screenshot-same-area.md)
   * [Dictate offline on Windows](guides/offline-dictation.md)
+  * [Crosshair cursor on Windows](guides/crosshair-cursor.md)
