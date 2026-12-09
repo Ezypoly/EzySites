@@ -39,6 +39,18 @@ A basic keystroke overlay shows the keys pressed. Ezy Key Cast can map combinati
 
 Select a preset for the app, map the actions you will explain and choose the monitor your recorder captures. Position the overlay where it leaves important controls visible. Record a quick preview to check that the overlay appears in your capture mode. Pause it from the tray when you finish the demonstration.
 
+## Showing keystrokes in a recording
+
+Windows has no built-in keystroke overlay, so the keys you press stay invisible in a recording unless a tool draws them. The options differ in one respect: whether the overlay is tied to the recorder.
+
+- **An overlay inside OBS.** A browser source fed by a community plugin renders keycaps in the stream. It works when OBS is the only recorder, and it disappears the moment you record with something else or demonstrate live in a call.
+- **A script of your own.** AutoHotkey can draw the pressed key in a window above other applications, at the cost of maintaining positioning, fonts, hotkeys, multi-monitor setups and cleanup yourself.
+- **A standalone overlay.** A separate window on the desktop appears in OBS captures, in a Teams or Zoom share and in a face-to-face demo, because it is simply another window on screen. Ezy Key Cast works this way.
+
+What matters for the viewer is readability: show the command rather than the key, keep the card off the controls you are demonstrating, set the font size against a downscaled preview and let the card disappear after 600–900 ms.
+
+The overlay sees what reaches the Windows keyboard hook. Keys swallowed by a low-level driver, or pressed in an application running as administrator while the overlay does not, will not appear; nor will anything an application suppresses, which is usually what you want for passwords.
+
 ## Download Ezy Key Cast
 
 Ezy Key Cast is a free download on [Gumroad](https://ezypoly.gumroad.com/l/ufoczm).
