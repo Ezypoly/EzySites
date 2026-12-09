@@ -45,16 +45,6 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 
 A standard arrow works well for general navigation, but its shape can obscure fine visual details. Ezy Cursor lets you select a compact marker or a more visible ring depending on the task. Unlike guides confined to a single editor, its screen overlay provides a visual reference outside individual document canvases. Cursor shapes and guides can be adjusted separately, so you can use a minimal pointer without guides or combine a pointer with a full-screen crosshair when alignment matters.
 
-## Crosshairs and guide lines across the screen
-
-Windows can change the size and colour of the pointer, but it cannot draw guide lines across the screen. A crosshair pointer is a cursor role that applications request themselves, so it applies inside that window only: move to the layer panel and the arrow is back.
-
-Design applications have their own guides — horizontal and vertical lines dragged from the rulers, with snapping and smart spacing. They are the right tool inside a document and they stop at the canvas edge, which is why comparing an element with something in another window needs a reference that spans the desktop.
-
-Every guide style in Ezy Cursor leaves a gap at the pointer, deliberately: lines drawn through the exact pixel you are aiming at hide the detail you were looking at. For retouching, a small gap and a small dot is enough; for layout, a wider gap marks the row and column without covering the element.
-
-These are visual references, not a ruler: there is no distance readout and no snapping. Applications that draw their own cursor ignore the system pointer, and whether the guides appear in a recording depends on the recording software.
-
 ## Download Ezy Cursor
 
 Ezy Cursor is a free download on [Gumroad](https://ezypoly.gumroad.com/l/lbxbkr).<br>

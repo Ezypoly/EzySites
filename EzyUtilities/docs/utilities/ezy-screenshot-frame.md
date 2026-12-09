@@ -45,18 +45,6 @@ Hotkeys are global while the frame is on screen: save, copy and send work from a
 
 Choose **Freehand**, **Rectangle**, **Arrow**, **Line** or **Eraser** from the drawing toolbar, where every button shows the tool itself, or press **1–5** with the pointer anywhere over the frame, the capture area included. Each tool remembers its own color and stroke width. Scroll to change the active stroke width, press **Ctrl+Z** to undo, or press **Delete** to clear the drawings. Hiding the frame clears its annotations, so you can reuse the crop for a fresh screenshot.
 
-## Compared with other capture tools
-
-The built-in snip (**Win+Shift+S**) starts from a fresh selection every time and does not restore the last rectangle, which makes it the slowest option for a series of shots. **ShareX** remembers regions and runs workflows after each capture, at the cost of a dense settings tree and a footprint beyond one task.
-
-A visible frame takes a third route: instead of storing coordinates in a dialog, it shows what will be captured. You place it once and a hotkey captures exactly what is inside it.
-
-- **What you see is what you get.** No surprises after a window resize or a monitor swap.
-- **Review before capture.** A tooltip, a notification or a highlighted row inside the frame is visible before the shot exists.
-- **Alignment across a series.** Two screenshots taken minutes apart share the same crop, so they can be compared or placed on the same slide.
-
-Limitations: the frame cannot be part of its own capture, it lives on one monitor at a time, and a capture cannot exceed the screen.
-
 ## Download Ezy Screenshot Frame
 
 Ezy Screenshot Frame is a free download on [Gumroad](https://ezypoly.gumroad.com/l/ndnpym).

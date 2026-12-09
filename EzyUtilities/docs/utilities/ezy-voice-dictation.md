@@ -54,16 +54,6 @@ The build is also shipped without the NVIDIA CUDA libraries, because they add ro
 
 Without those libraries **Device** shows only `auto` and `cpu`, so the app never offers a runtime it cannot run. `auto` uses the GPU when it is present and falls back to CPU int8 otherwise.
 
-## Why offline matters
-
-Windows voice typing (**Win+H**) streams audio to Microsoft and needs a network connection. For a shopping list that is fine; for client calls, medical notes or unpublished drafts it is a policy question, not a technical one. Some language packs add on-device recognition, but which languages get it depends on the Windows build.
-
-Offline dictation means the acoustic model runs on your own processor: nothing is uploaded, and the recogniser, the language model and the text stay on the machine. The price is size — a model good enough for everyday dictation is hundreds of megabytes and is loaded into memory while running.
-
-Three questions separate the tools: where the audio goes, whether the model ships with the installer or is downloaded, and whether the text lands in the application you are working in rather than in a separate window.
-
-Where dictation still fails: names and jargon (the weak spot of every recogniser), overlapping speakers (that is diarisation, a different feature), and long sessions (proofreading an hour of text takes real time, so short bursts work better).
-
 ## Download Ezy Voice Dictation
 
 Ezy Voice Dictation is a free download on [Gumroad](https://ezypoly.gumroad.com/l/nuoie).
