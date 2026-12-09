@@ -1,0 +1,72 @@
+site_name: Ezy Unreal Frame
+site_description: The Ezy Unreal Frame documentation, mirrored from the GitBook space.
+site_url: https://ezypoly.github.io/EzySites/frame/
+docs_dir: EzyDocumentation
+hooks:
+  - hooks/site_assets.py
+site_dir: site/frame
+use_directory_urls: false
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: slate
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to light
+    - scheme: default
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  icon:
+    logo: material/cube-outline
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+
+# Mirrors SUMMARY.md of the GitBook space, so the order stays the same there and
+# here. The first entry is the space's own README.
+nav:
+  - Ezy Frame: README.md
+  - Quick Start: quick-setup.md
+  - Ways to Launch: installation.md
+  - Using Ezy Frame: quick-start.md
+  - Install Ezy Unreal Frame: native-companion-c++-plugin.md
+  - Advanced:
+      - Create and Organize Tools: creating-tools.md
+      - Blueprint Actions and Arguments: blueprint-actions.md
+      - Interfaces and Tool Visibility: overview.md
+      - Web Panel: web-panel.md
+      - Editions and Included Tools: editions.md
+      - Operator Reference: operators.md
+  - Ezy Utilities: https://ezypoly.github.io/EzySites/
+
+exclude_docs: |
+  SUMMARY.md
+  sync_operator_tooltips.py
+
+validation:
+  omitted_files: ignore
+  absolute_links: warn
