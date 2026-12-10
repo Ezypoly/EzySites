@@ -33,8 +33,6 @@ The scanner covers dozens of Windows creative applications, including Blender, M
 3. On the destination PC, choose **Open / restore** and either drop the snapshot folder onto the window or select it with **Open snapshot…**. Selecting the save library is enough: the newest snapshot inside it is resolved automatically.
 4. Review destination paths and run **Preview restore** before restoring. Keep the rollback package until you have verified the result.
 
-[Download Ezy CG Soft Migrator](https://github.com/Ezypoly/EzyCGSoftMigrator/releases/latest)
-
 ## Does restoring replace my entire settings folder?
 
 Restore merges the saved files into the destination. Unrelated files are preserved. Existing files and registry values that will be overwritten are captured for rollback.
