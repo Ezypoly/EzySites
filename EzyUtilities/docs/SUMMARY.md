@@ -5,4 +5,4 @@
 * [Ezy Key Cast](utilities/ezy-key-cast.md)
 * [Ezy Prompt Graph (VIP)](programs/ezy-prompt-graph.md)
 * [Ezy Lighting Sandbox (VIP)](programs/ezy-lighting-sandbox.md)
-* [Ezy Graphics Settings Migrator (VIP)](programs/ezy-graphics-settings-migrator.md)
+* [Ezy Graphics Settings Migrator](programs/ezy-graphics-settings-migrator.md)
