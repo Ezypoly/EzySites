@@ -66,7 +66,7 @@ Where dictation still fails: names and jargon (the weak spot of every recogniser
 
 ## Download Ezy Voice Dictation
 
-Ezy Voice Dictation is a free download on [Gumroad](https://ezypoly.gumroad.com/l/nuoie).
+EzyVoice Dictation 1.4.1 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyvoice-v1.4.1/EzyVoice-v1.4.1-win-x64.zip).
 
 ## Frequently asked questions
 
