@@ -34,6 +34,7 @@ A basic keystroke overlay shows the keys pressed. Ezy Key Cast can map combinati
 * **Overlay styling.** Set position, font size, colors, opacity, fade timing and effects per preset. Adjust the overlay so it stays readable over the application you are demonstrating.
 * **Hotkey practice.** Build an exercise from a comma-separated pool of your own keys and combinations. Use short exercises for a new keymap or a longer set to rehearse related commands.
 * **Editable presets.** Keep separate INI files for each workflow. Bundled examples include Blender, OBS Studio, DaVinci Resolve and ZBrush.
+* **Auto-update.** On launch the app checks the public Ezy-Releases repository, verifies a newer build with SHA-256 and restarts into it. Switch it off in the tray menu.
 
 ## Show keyboard input in a tutorial
 
@@ -53,7 +54,7 @@ The overlay sees what reaches the Windows keyboard hook. Keys swallowed by a low
 
 ## Download Ezy Key Cast
 
-Ezy Key Cast 1.2.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezykeycast-v1.2.0/EzyKeyCast-v1.2.0-win-x64.zip).
+Ezy Key Cast 1.3.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezykeycast-v1.3.0/EzyKeyCast-v1.3.0-win-x64.zip).
 
 ## Get started
 

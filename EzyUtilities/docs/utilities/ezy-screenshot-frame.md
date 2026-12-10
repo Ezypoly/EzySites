@@ -24,6 +24,7 @@ In a typical drag-to-snip workflow, each screenshot starts with a new selection.
 
 - **Instant region copy** works like a quick snip. Drag a rectangle and release to copy its contents to the clipboard.
 - **Place persistent frame** starts with the same drag gesture and leaves the frame on screen with its controls. Use it to fine-tune the crop, annotate the region or capture it repeatedly.
+- **Auto-update** checks the public Ezy-Releases repository on launch and restarts into a newer build after verifying its SHA-256. Switch it off in the tray menu.
 
 At any time during either selection gesture, press **Esc** or right-click to cancel. Click the tray icon to show or hide the frame.
 
@@ -59,7 +60,7 @@ Limitations: the frame cannot be part of its own capture, it lives on one monito
 
 ## Download Ezy Screenshot Frame
 
-Ezy Screenshot Frame 1.2.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyscreenshotframe-v1.2.0/EzyScreenshotFrame-v1.2.0-win-x64.zip).
+Ezy Screenshot Frame 1.3.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyscreenshotframe-v1.3.0/EzyScreenshotFrame-v1.3.0-win-x64.zip).
 
 ## Get started
 

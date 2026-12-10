@@ -32,12 +32,13 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 ## Features
 
 * **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers. **None** at the top of the list hides the pointer completely.
-* **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. Select **None** to hide the guides while a cursor shape is visible; when the pointer itself is hidden, the guides stay on automatically.
+* **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. **Use screen guides** switches the crosshair on or off independently of the cursor, and the last style you picked comes back when you switch it on again.
 * **Always on top:** the guides stay above other windows, including applications that keep themselves in front, and pause while the tray menu is open.
 * **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
 * **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
 * **Context-sensitive cursor control:** text, links, pen, crosshair, up-arrow and the touch pointers either keep the standard Windows cursors or use the selected shape. Wait, busy, resize and forbidden cursors always stay standard, because replacing them would hide what the system is telling you.
-* **Quick tray controls:** switch custom cursors on or off, change shapes and guides, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
+* **Quick tray controls:** switch custom cursors and screen guides on or off independently, change shapes and guide styles, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
+* **Auto-update:** on launch the app checks the public Ezy-Releases repository, verifies a newer build with SHA-256 and restarts into it. Switch it off in the tray menu.
 * **Persistent settings:** your preferences are retained between launches.
 * **Direct executable:** the C# WinForms app runs from `EzyCursor.exe`. The Slim arrow has a redrawn silhouette with its click point at the tip.
 
@@ -57,14 +58,14 @@ These are visual references, not a ruler: there is no distance readout and no sn
 
 ## Download Ezy Cursor
 
-Ezy Cursor 7.0.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezycursor-v7.0.0/EzyCursor-v7.0.0-win-x64.zip).<br>
+Ezy Cursor 7.1.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezycursor-v7.1.0/EzyCursor-v7.1.0-win-x64.zip).<br>
 
 ## Get started
 
 1. On Windows x64, run the portable **EzyCursor.exe** from any folder.
 2. If .NET 8 Desktop Runtime x64 is missing, follow the launch prompt to download it from Microsoft. Install the runtime and run **EzyCursor.exe** again.
 3. Click or right-click the Ezy Cursor icon in the Windows notification area.
-4. Choose a cursor under **Cursor shape** — **None** sits at the top and hides the pointer — then select a guide style if needed.
+4. Choose a cursor under **Cursor shape** — **None** sits at the top and hides the pointer — then switch on **Use screen guides** and pick a style if needed.
 5. Adjust colors and the cursor outline in the appearance menu.
 6. Use **Exit** in the tray menu to close the utility and restore the original Windows cursor settings.
 
@@ -74,7 +75,7 @@ Launching the app a second time brings the running copy forward instead of start
 
 ### How can I get a full-screen crosshair that follows my mouse on Windows?
 
-Launch Ezy Cursor, open its tray menu and select a guide style. Horizontal and vertical lines follow the mouse pointer and stop short of its center. Select **None** to hide them while a cursor shape is visible.
+Launch Ezy Cursor, open its tray menu, switch on **Use screen guides** and pick a style. Horizontal and vertical lines follow the mouse pointer and stop short of its center. Turn **Use screen guides** off to hide them while the cursor stays as it is.
 
 ### Can I replace the Windows arrow with a small dot or a ring?
 
@@ -86,15 +87,15 @@ No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it i
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 
-Not while the custom cursor is off. **Use custom cursor** is the master switch: turning it off returns the standard Windows pointer and switches the guides off with it. Switching it back on restores the guide style you had before.
+Yes. **Use screen guides** is a separate switch: turn **Use custom cursor** off and the guides keep working, so you can keep the standard Windows arrow and still use the full-screen crosshair. The two switches do not affect each other.
 
-To keep the guides but hide the pointer, choose **None** as the cursor shape.
+To keep the guides but hide the pointer instead, choose **None** as the cursor shape.
 
 ### Can I hide the mouse pointer and work with only the guides?
 
-Choose **None** as the cursor shape. The pointer becomes invisible and the crosshair is what you aim with; the usual gap around the pointer position is kept.
+Choose **None** as the cursor shape and make sure **Use screen guides** is on. The pointer becomes invisible and the crosshair is what you aim with; the usual gap around the pointer position is kept.
 
-While the pointer is hidden the guides always stay on: **None** is disabled in the guide style menu, and if the app starts with the pointer hidden and no guide style it restores the last style used. Otherwise there would be nothing on screen to aim with. Selecting a visible cursor shape again brings **None** back for the guides.
+Because the switches are independent, the guides can also be on while the standard pointer is visible, or off while the pointer is hidden. If you turn both off, nothing is drawn on screen.
 
 ### Does Ezy Cursor measure distances or snap objects into alignment?
 
@@ -114,7 +115,7 @@ Generated cursors, `settings.json`, `originals.json` (the saved original cursor 
 
 ### How do I restore the normal Windows mouse cursor?
 
-Disable **Use custom cursor** to switch to standard Windows cursors; the guides are switched off with it. Or select **Exit** to restore the original cursor settings and close the application. Ezy Cursor also repairs cursor values left behind by a session that was closed abruptly.
+Disable **Use custom cursor** to switch to standard Windows cursors; the guides keep their own setting. Or select **Exit** to restore the original cursor settings and close the application. Ezy Cursor also repairs cursor values left behind by a session that was closed abruptly.
 
 ## Removing the app
 
