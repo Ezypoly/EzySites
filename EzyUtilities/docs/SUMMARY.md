@@ -6,6 +6,10 @@
 * [Ezy Key Cast](utilities/ezy-key-cast.md)
 * [Ezy Graphics Settings Migrator](programs/ezy-graphics-settings-migrator.md)
 
+## Downloads
+
+* [All releases](releases.md)
+
 ## VIP
 
 * [Ezy Prompt Graph](programs/ezy-prompt-graph.md)
