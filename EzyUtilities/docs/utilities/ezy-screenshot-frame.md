@@ -59,7 +59,7 @@ Limitations: the frame cannot be part of its own capture, it lives on one monito
 
 ## Download Ezy Screenshot Frame
 
-Ezy Screenshot Frame is a free download on [Gumroad](https://ezypoly.gumroad.com/l/ndnpym).
+Ezy Screenshot Frame 1.2.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyscreenshotframe-v1.2.0/EzyScreenshotFrame-v1.2.0-win-x64.zip).
 
 ## Get started
 

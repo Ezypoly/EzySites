@@ -53,7 +53,7 @@ The overlay sees what reaches the Windows keyboard hook. Keys swallowed by a low
 
 ## Download Ezy Key Cast
 
-Ezy Key Cast is a free download on [Gumroad](https://ezypoly.gumroad.com/l/ufoczm).
+Ezy Key Cast 1.2.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezykeycast-v1.2.0/EzyKeyCast-v1.2.0-win-x64.zip).
 
 ## Get started
 
