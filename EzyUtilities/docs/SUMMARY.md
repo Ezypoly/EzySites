@@ -10,6 +10,10 @@
 
 * [All releases](releases.md)
 
+## Textures
+
+* [UV Checkers](textures/checkers.md)
+
 ## VIP
 
 * [Ezy Prompt Graph](programs/ezy-prompt-graph.md)

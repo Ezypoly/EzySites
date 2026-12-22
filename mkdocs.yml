@@ -54,6 +54,8 @@ nav:
   - Ezy Graphics Settings Migrator: programs/ezy-graphics-settings-migrator.md
   - Downloads:
       - All releases: releases.md
+  - Textures:
+      - UV Checkers: textures/checkers.md
   - VIP:
       - Ezy Prompt Graph: programs/ezy-prompt-graph.md
       - Ezy Lighting Sandbox: programs/ezy-lighting-sandbox.md
