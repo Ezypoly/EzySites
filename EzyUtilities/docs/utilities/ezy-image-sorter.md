@@ -65,7 +65,7 @@ Action shortcuts appear in tooltips when you hover the toolbar button; tag numbe
 
 ## Download Ezy Image Sorter
 
-Ezy Image Sorter 0.6.6 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyimagesorter-v0.6.6/EzyImageSorter-v0.6.6-win-x64.zip).
+Ezy Image Sorter 0.6.7 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyimagesorter-v0.6.7/EzyImageSorter-v0.6.7-win-x64.zip).
 
 ## Get started
 
