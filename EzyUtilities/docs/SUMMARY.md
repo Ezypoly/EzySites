@@ -4,6 +4,7 @@
 * [Ezy Screenshot Frame](utilities/ezy-screenshot-frame.md)
 * [Ezy Voice Dictation](utilities/ezy-voice-dictation.md)
 * [Ezy Key Cast](utilities/ezy-key-cast.md)
+* [Ezy Image Sorter](utilities/ezy-image-sorter.md)
 * [Ezy Graphics Settings Migrator](programs/ezy-graphics-settings-migrator.md)
 
 ## Downloads

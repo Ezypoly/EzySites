@@ -1,5 +1,5 @@
 ---
-description: One public repository with every Ezy build, from EzyVoice Dictation and Ezy Cursor to Key Cast, Screenshot Frame and the settings migrator.
+description: One public repository with every Ezy build, from EzyVoice Dictation and Ezy Cursor to Key Cast, Screenshot Frame, Image Sorter and the settings migrator.
 ---
 
 # Releases
@@ -22,6 +22,7 @@ Every tool keeps its own tags in that repository, so the list mixes them:
 | Ezy Cursor | `ezycursor-v*` |
 | Ezy Key Cast | `ezykeycast-v*` |
 | Ezy Screenshot Frame | `ezyscreenshotframe-v*` |
+| Ezy Image Sorter | `ezyimagesorter-v*` |
 | Ezy CG Soft Migrator | `ezycgsoftmigrator-v*` |
 
 Older builds stay in the same list and keep working through their permanent
