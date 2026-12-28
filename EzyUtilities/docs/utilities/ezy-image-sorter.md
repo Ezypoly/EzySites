@@ -26,7 +26,7 @@ Ezy Image Sorter is a portable Windows image viewer and tag-based sorter. Open a
 - **One tag per image.** Assign a tag by clicking it or by pressing its number key; pressing the same tag again clears it. The active tag is highlighted with a checkmark in the list.
 - **Tags from embedded metadata.** JPEG and PNG images use the standard XMP `xmp:Label` field without re-encoding the pixels. An existing label from Lightroom or another application is read as the image tag. ExifTool is used when available for extended XMP and other formats; otherwise a local `.ezy-image-sorter.json` index beside the images keeps the labels.
 - **Unknown labels are easy to adopt.** When an image carries a label that is not in the tag list, the sidebar shows **Tag not in list: Name** with a **+** button. Press **+** to add that tag to the list with the next free number shortcut; the image label itself is left as it was.
-- **Tags with shortcuts and ordering.** Drag tags to reorder them. Right-click a tag to rename it, remove it from the list or change its shortcut. A shortcut is shown as a tooltip when you hover a button or tag, keeping the interface clean.
+- **Tags with shortcuts and ordering.** Drag tags to reorder them. Right-click a tag to rename it, remove it from the list or change its shortcut. Tag number keys stay visible next to the tag name; toolbar action shortcuts appear as tooltips when you hover the button.
 - **Sort into folders.** The app shows how many files will move and into which folders before it moves them. Files are moved, not copied. Untagged images stay in the original folder; name collisions receive `_1`, `_2` suffixes.
 - **Undo.** Undo restores the last sort or deletion, including after restarting the app. Deleted images are moved to a `.ezy-image-sorter-trash` subfolder rather than the Recycle Bin, so Undo can bring them back.
 - **Rotation and cleanup.** Rotate the current JPEG, PNG, BMP or WebP image in place. JPEG is re-encoded at quality 95; other formats are rotated losslessly where supported.
@@ -49,7 +49,7 @@ The local index is also used when the embedded metadata cannot be written. The s
 
 ## Default keyboard shortcuts
 
-Shortcuts are shown in tooltips when you hover the corresponding button or tag. Right-click a toolbar button or tag to assign a different key, combination or mouse-wheel gesture.
+Action shortcuts appear in tooltips when you hover the toolbar button; tag number keys stay visible next to the tag name. Right-click a toolbar button or tag to assign a different key, combination or mouse-wheel gesture.
 
 | Action | Default shortcut |
 | --- | --- |
@@ -65,7 +65,7 @@ Shortcuts are shown in tooltips when you hover the corresponding button or tag. 
 
 ## Download Ezy Image Sorter
 
-Ezy Image Sorter 0.6.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyimagesorter-v0.6.0/EzyImageSorter-v0.6.0-win-x64.zip).
+Ezy Image Sorter 0.6.1 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezyimagesorter-v0.6.1/EzyImageSorter-v0.6.1-win-x64.zip).
 
 ## Get started
 
