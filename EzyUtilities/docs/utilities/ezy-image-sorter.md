@@ -27,7 +27,7 @@ Ezy Image Sorter is a portable Windows image viewer and tag-based sorter. Open a
 - **Tags from embedded metadata.** JPEG and PNG images use the standard XMP `xmp:Label` field without re-encoding the pixels. An existing label from Lightroom or another application is read as the image tag. ExifTool is used when available for extended XMP and other formats; otherwise a local `.ezy-image-sorter.json` index beside the images keeps the labels.
 - **Unknown labels are easy to adopt.** When an image carries a label that is not in the tag list, the sidebar shows **Tag not in list: Name** with a **+** button. Press **+** to add that tag to the list with the next free number shortcut; the image label itself is left as it was.
 - **Tags with shortcuts and ordering.** Drag tags to reorder them. Right-click a tag to rename it, remove it from the list or change its shortcut. Tag number keys stay visible in front of the tag name, without brackets; toolbar action shortcuts appear as tooltips when you hover the button.
-- **Sort into folders.** The app shows how many files will move and into which folders before it moves them. Files are moved, not copied. Untagged images stay in the original folder; name collisions receive `_1`, `_2` suffixes.
+- **Sort into folders.** The app reads tags and moves tagged images in background threads, so the window stays responsive. Folders named after tags are created in the current folder when missing; an existing tag folder is reused. It shows how many files will move before moving them. Files are moved, not copied. Untagged images stay in the original folder; name collisions receive `_1`, `_2` suffixes.
 - **Undo.** Undo restores the last sort or deletion, including after restarting the app. Deleted images are moved to a `.ezy-image-sorter-trash` subfolder rather than the Recycle Bin, so Undo can bring them back.
 - **Rotation and cleanup.** Rotate the current JPEG, PNG, BMP or WebP image in place. JPEG is re-encoded at quality 95; other formats are rotated losslessly where supported.
 - **Remembers the last folder.** On the next launch it reopens the folder you used last, and the Open folder dialog starts from that path.
@@ -43,7 +43,7 @@ The local index is also used when the embedded metadata cannot be written. The s
 
 ## Sorting, undo and the recovery folder
 
-**Sort into folders** shows the number of files and the folder names before moving anything. It moves only tagged images; untagged files stay where they are. If a destination file with the same name exists, the moved file gets a numbered suffix.
+**Sort into folders** reads tags in the background, then shows the number of files and the folder names before moving anything. Tag folders are created in the current folder if they do not exist; existing folders with the same tag name are reused. The move itself also runs in the background. Only tagged images move; untagged files stay where they are. If a destination file with the same name exists, the moved file gets a numbered suffix.
 
 **Delete** moves the current image into `.ezy-image-sorter-trash` inside its folder without asking and opens the next image. The move runs in a background thread, so the window stays responsive on slow network folders while it finishes. The file is not re-encoded. **Ctrl+Z** restores the last deletion or sort in reverse order, and the history is kept on disk for that folder. Empty folders created by sorting remain after undo.
 
