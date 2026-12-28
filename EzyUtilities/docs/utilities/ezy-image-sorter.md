@@ -23,7 +23,7 @@ Ezy Image Sorter is a portable Windows image viewer and tag-based sorter. Open a
 ## Features
 
 - **Compact image viewer.** Previous and next navigation, fit-to-window, mouse-wheel zoom and drag panning. The pointer stays a normal arrow while you pan.
-- **One tag per image.** Assign a tag by clicking it or by pressing its number key; pressing the same tag again clears it. The active tag is highlighted with a checkmark in the list.
+- **One tag per image.** Assign a tag by clicking it or by pressing its number key; pressing the same tag again clears it. The active tag is highlighted in the list.
 - **Tags from embedded metadata.** JPEG and PNG images use the standard XMP `xmp:Label` field without re-encoding the pixels. An existing label from Lightroom or another application is read as the image tag. ExifTool is used when available for extended XMP and other formats; otherwise a local `.ezy-image-sorter.json` index beside the images keeps the labels.
 - **Unknown labels are easy to adopt.** When an image carries a label that is not in the tag list, the sidebar shows **Tag not in list: Name** with a **+** button. Press **+** to add that tag to the list with the next free number shortcut; the image label itself is left as it was.
 - **Tags with shortcuts and ordering.** Drag tags to reorder them. Right-click a tag to rename it, remove it from the list or change its shortcut. Tag number keys stay visible in front of the tag name, without brackets; toolbar action shortcuts appear as tooltips when you hover the button.
