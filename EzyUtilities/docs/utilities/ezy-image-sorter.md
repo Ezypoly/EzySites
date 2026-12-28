@@ -45,7 +45,7 @@ The local index is also used when the embedded metadata cannot be written. The s
 
 **Sort into folders** shows the number of files and the folder names before moving anything. It moves only tagged images; untagged files stay where they are. If a destination file with the same name exists, the moved file gets a numbered suffix.
 
-**Delete** moves the current image into `.ezy-image-sorter-trash` inside its folder without asking and opens the next image. The file is not re-encoded. **Ctrl+Z** restores the last deletion or sort in reverse order, and the history is kept on disk for that folder. Empty folders created by sorting remain after undo.
+**Delete** moves the current image into `.ezy-image-sorter-trash` inside its folder without asking and opens the next image. The move runs in a background thread, so the window stays responsive on slow network folders while it finishes. The file is not re-encoded. **Ctrl+Z** restores the last deletion or sort in reverse order, and the history is kept on disk for that folder. Empty folders created by sorting remain after undo.
 
 ## Default keyboard shortcuts
 
