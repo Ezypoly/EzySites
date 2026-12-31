@@ -7,15 +7,13 @@ description: >-
 
 # Ezy Cursor
 
-<figure><img src="../.gitbook/assets/Untitled-1.png" alt=""><figcaption></figcaption></figure>
+Ezy Cursor is a Windows tray utility with 15 cursor shapes and optional full-screen guides that follow your pointer. Choose a shape and color, or select **None** to hide the pointer and aim with the guides alone.
 
+<figure><img src="../.gitbook/assets/ezy-cursor-states.png" alt="All 15 Ezy Cursor shapes compared across clicks, links, text, precision, help, loading, unavailable actions, moving and resizing"><figcaption><p>Each row shows one shape. The last four columns show resize directions. Wait and Busy show one frame of each animation.</p></figcaption></figure>
 
+**Ezy** covers all 17 Windows cursor roles. For the other shapes, turn off **Use standard cursors for other roles** to see the indicators in the table. Handwriting, alternate selection, location and person selection keep their Windows cursors on those shapes.
 
-<figure><img src="../.gitbook/assets/image (2).png" alt="Ezy Cursor controls"><figcaption></figcaption></figure>
-
-Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the standard mouse pointer with one of 14 predefined cursor shapes whose colors and outline can be adjusted, can hide the pointer entirely, and optionally displays horizontal and vertical screen-wide guides that follow the pointer. It helps you see exactly where you are pointing, compare positions on screen and reduce visual clutter when working with detailed graphics.
-
-<figure><img src="../.gitbook/assets/image (3).png" alt="Ezy Cursor preview"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2).png" alt="Orange dot with dashed horizontal and vertical screen guides"><figcaption></figcaption></figure>
 
 ## What is Ezy Cursor useful for?
 
@@ -26,17 +24,16 @@ Ezy Cursor (also known as EzyCursor) is a Windows tray utility that replaces the
 | Photoshop, Blender and Unreal Engine workflows | Choose a less intrusive system pointer for detailed work where the application uses the Windows cursor.                           |
 | Image editing and visual inspection            | Compare the alignment of edges, objects and features across an image.                                                             |
 | Screen recording and tutorials                 | A contrasting cursor or ring can make pointer movements easier for viewers to follow, where the recording software captures them. |
-| Finding the mouse pointer                      | Choose a distinctive shape, color and outline to improve visibility against busy backgrounds.                                     |
+| Finding the mouse pointer                      | Choose a distinctive shape and color to improve visibility against busy backgrounds.                                     |
 | Desktop alignment and visual measurement       | Use a mouse-following crosshair as a visual reference across the screen, without measuring numerical distances.                   |
 
 ## Features
 
-* **14 predefined cursor shapes:** 4, 6 and 8 pixel dots, crosshair, small and medium rings, ring with center dot, X cross, compact plus, square, slim arrow and three angular pointers. **None** at the top of the list hides the pointer completely.
+* **15 cursor shapes** include Ezy, three dot sizes, three rings, a crosshair, an X, a plus, a square, a slim arrow and three angular pointers. Choose **None** to hide the pointer.
 * **Four screen guide styles:** thin solid, medium solid, dashed and dotted. All four leave a gap around the pointer. **Use screen guides** switches the crosshair on or off independently of the cursor, and the last style you picked comes back when you switch it on again.
 * **Always on top:** the guides stay above other windows, including applications that keep themselves in front, and pause while the tray menu is open.
-* **Live color controls:** adjust hue, saturation and brightness independently for the cursor, guide lines and cursor outline. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
-* **Optional cursor outline:** adjust contrast against light, dark or complex backgrounds.
-* **Context-sensitive cursor control:** text, links, pen, crosshair, up-arrow and the touch pointers either keep the standard Windows cursors or use the selected shape. Wait, busy, resize and forbidden cursors always stay standard, because replacing them would hide what the system is telling you.
+* **Live color controls:** adjust hue, saturation and brightness independently for the cursor and guide lines. Changes preview as you drag. **OK** saves the color and **Cancel** restores the previous color.
+* **Cursor feedback** shows when you press a mouse button. On rings and the square, a moving gap in the perimeter indicates waiting. A center dot means work is continuing in the background.
 * **Quick tray controls:** switch custom cursors and screen guides on or off independently, change shapes and guide styles, and optionally start with Windows. The shape picker stays open while you try different cursors. Click outside the menu to close it.
 * **Auto-update:** on launch the app checks the public Ezy-Releases repository, verifies a newer build with SHA-256 and restarts into it. Switch it off in the tray menu.
 * **Persistent settings:** your preferences are retained between launches.
@@ -66,7 +63,7 @@ Ezy Cursor 7.2.0 is a free download from [GitHub Releases](https://github.com/Ez
 2. If .NET 8 Desktop Runtime x64 is missing, follow the launch prompt to download it from Microsoft. Install the runtime and run **EzyCursor.exe** again.
 3. Click or right-click the Ezy Cursor icon in the Windows notification area.
 4. Choose a cursor under **Cursor shape** — **None** sits at the top and hides the pointer — then switch on **Use screen guides** and pick a style if needed.
-5. Adjust colors and the cursor outline in the appearance menu.
+5. Choose cursor and guide colors under **Appearance**.
 6. Use **Exit** in the tray menu to close the utility and restore the original Windows cursor settings.
 
 Launching the app a second time brings the running copy forward instead of starting another one. Exit it before replacing the executable with a newer build.
@@ -83,7 +80,7 @@ Yes. Ezy Cursor offers three dot sizes, ring shapes, crosshairs and several poin
 
 ### Can I import or draw my own cursor shape?
 
-No. Ezy Cursor offers predefined shapes with adjustable colors and outline; it is not a cursor shape editor.
+No. You can pick a predefined shape and change its color.
 
 ### Can I use the screen guides without replacing the standard mouse pointer?
 
