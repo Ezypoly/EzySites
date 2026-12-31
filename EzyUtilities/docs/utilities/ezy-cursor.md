@@ -58,7 +58,7 @@ These are visual references, not a ruler: there is no distance readout and no sn
 
 ## Download Ezy Cursor
 
-Ezy Cursor 7.1.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezycursor-v7.1.0/EzyCursor-v7.1.0-win-x64.zip).<br>
+Ezy Cursor 7.2.0 is a free download from [GitHub Releases](https://github.com/Ezypoly/Ezy-Releases/releases/download/ezycursor-v7.2.0/EzyCursor-v7.2.0-win-x64.zip).<br>
 
 ## Get started
 
